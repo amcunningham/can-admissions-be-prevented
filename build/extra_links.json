@@ -1,0 +1,18 @@
+{
+ "_about": "Links the build adds that the review's own text does not supply. 'author_year': studies the review names without giving any link. 'named': studies the review mentions by name; each points to the author-and-year citation whose link is used.",
+ "author_year": {
+  "Sadak 2017": "https://doi.org/10.1017/S1041610217000217",
+  "Williamson 2023": "https://doi.org/10.1002/gps.5966",
+  "Jacobsohn 2019": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6458085",
+  "Beck 2021": "https://pubmed.ncbi.nlm.nih.gov/32050779/",
+  "Toot 2013": "https://doi.org/10.1080/13607863.2012.732037"
+ },
+ "named": {
+  "PRISMATIC 2": "Kingston 2025",
+  "PRISMATIC": "Snooks 2019",
+  "Partnership for Older People Projects": "Steventon 2011",
+  "British Red Cross Support at Home": "Georghiou and Steventon 2014",
+  "Lothian care-planning study": "Leckcivilize 2021",
+  "Nairn study": "Baker 2012"
+ }
+}

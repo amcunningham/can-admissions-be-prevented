@@ -10,6 +10,8 @@ Site: https://amcunningham.github.io/can-admissions-be-prevented/
 - `review.md` is the same review as Markdown.
 - `build/` makes both from `build/review.xml`, an export of the working copy of the review. Run `python3 build/build.py`.
 
+The working copy links a study where it is first cited. The build adds a link to every other mention of a study, using the links the review already has and its reference list. `build/extra_links.json` holds the few addresses the review does not supply, and the studies it mentions by name, such as PRISMATIC.
+
 ## How it was made
 
 The working copy of the review is edited elsewhere and exported here. Claude, an AI model made by Anthropic, helped find and summarise the studies and draft the review. The film was made with Claude, working from the review. All the images in it are generated, none shows a real person, place or record, and the sound is synthesised.
