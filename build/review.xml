@@ -1,0 +1,1490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doc source="Export of the working copy of the review, 5 December 2026">
+ <paragraph heading="1"><text>Can emergency admissions of older people be prevented? What studies of why they happen show</text></paragraph>
+ <paragraph><date value="2026-12-04" /><text> · </text><mention name="Anne Marie Cunningham" /></paragraph>
+ <paragraph heading="2"><text>Summary</text></paragraph>
+ <paragraph><text>Policy across the UK aims to reduce emergency admissions of older people by moving care into the community. In England, the Neighbourhood Health Framework (2026) sets a target of 10% fewer non-elective admissions by March 2029 for people with mid to severe frailty, in a care home or housebound, and for people at the end of life, and neighbourhood support teams announced in November 2026 are expected to cut about 4 million emergency bed days. In Northern Ireland, trusts are to move about 2% of hospital spending a year into neighbourhood services from 2026/27, with an initial focus on older people. An earlier English target, under the Better Care Fund, was not met.</text></paragraph>
+ <paragraph><text>This review examines what 27 studies of why older people are admitted show about whether those admissions could have been prevented, and whether the changes the studies recommend have reduced admissions where they have been tested.</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text>How much is preventable depends on the definition used and on who judges. Judgements of individual admissions mostly put it below a quarter, and patients and doctors rarely agreed on which admissions they were.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Most admissions followed a real deterioration that could not be managed at home with the help available at the time. In 23 of the 27 studies, what could have been done differently concerned the point of crisis: information about the person and their wishes, care that could be arranged at home that day, out-of-hours cover, and expertise in older people's care.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Of the changes tested elsewhere, structured discharge planning has the most consistent evidence: a small reduction in readmissions. Proactive care for older people at home, care plans for people selected by risk, risk stratification and crisis response services have not reduced admissions against controls; introducing a risk tool in Welsh practices was followed by about 1% more emergency admissions. Advance care planning in care homes is associated with fewer admissions, on low-certainty evidence.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Evaluations that compare admissions before and after referral overstate effects, because admissions fall after a crisis without any new service.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>No evaluation of a crisis service recorded why each person was admitted, so none shows whether same-day care at home changes the decision the studies describe most often.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph heading="2"><text>Policy context</text></paragraph>
+ <paragraph><text>Reducing emergency admissions of older people has been a policy aim across the UK for more than a decade, usually through moving care from hospital to the community.</text></paragraph>
+ <paragraph><text>In England, the Better Care Fund asked local areas to plan for at least a 3.5% reduction in emergency admissions from 2014 levels. The National Audit Office judged that assumption ambitious, given that emergency admissions had risen by 47% over the previous 15 years (</text><text><link href="https://www.nao.org.uk/reports/planning-better-care-fund-2/">NAO 2014</link></text><text>). Between 2014/15 and 2015/16, emergency admissions rose by 87,000 against a planned fall of 106,000 (</text><text><link href="https://www.nao.org.uk/reports/health-and-social-care-integration/">NAO 2017</link></text><text>). In 2016/17, 32% of local areas reported meeting their own targets, and the NAO found limited evidence that national programmes had slowed the growth in admissions (</text><text><link href="https://www.nao.org.uk/wp-content/uploads/2018/02/Reducing-emergency-admissions.pdf">NAO 2018</link></text><text>). T</text><text>wo other national schemes from that period, the avoiding unplanned admissions enhanced service (2014 to 2017) and the new care model vanguards, are described under Plans for a crisis and Proactive care and risk stratification, below</text><text>.</text></paragraph>
+ <paragraph><text>The 10 Year Health Plan for England (July 2025) makes moving care from hospital to the community one of its three shifts, through a neighbourhood health service (</text><text><link href="https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future">DHSC 2025</link></text><text>). The Neighbourhood Health Framework (March 2026) sets targets for March 2029 against a 2025/26 baseline: a 10% reduction in non-elective admissions and bed days of one day or more for people with mid to severe frailty, in a care home or housebound, and the same for people at the end of life, with no growth in non-elective admissions for these groups overall. It states that people over 75 with frailty, people at the end of life and care home residents make up 3% to 5% of the population but account for over a quarter of non-elective admissions and half of bed days. It names risk stratification, continuity of care and expanded urgent community response among the means. It says that similar proposals have been made over the past 15 years, and does not say how the 10% figure was derived (</text><text><link href="https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework">DHSC and NHS England 2026</link></text><text>).</text></paragraph>
+ <paragraph><text>In November 2026 the Health and Social Care Secretary announced neighbourhood support teams for nearly 2 million of the most frail and vulnerable people in England, including frail older people, people with dementia, care home residents and people approaching the end of life. The NHS is to identify them proactively, and each is to have a single point of contact, a care plan, regular reviews and a coordinated crisis response. The announcement estimates that this </text><text>could cut around 4.3 million bed days, with net savings to the NHS of more than £1 billion each</text><text> year, on the basis that 3% to 5% of the population accounts for about 70% of emergency bed days; it </text><text>gives no period for the bed days, and </text><text>does not say how the estimate was derived or cite evaluations (</text><text><link href="https://www.gov.uk/government/news/new-personalised-care-to-keep-18-million-people-out-of-hospital">DHSC 2026b</link></text><text>).</text></paragraph>
+ <paragraph><text>In Wales, the Six Goals for Urgent and Emergency Care (2021 to 2026) include coordinated support for people at greater risk of needing urgent care and clinically safe alternatives to admission (</text><text><link href="https://www.gov.wales/six-goals-urgent-and-emergency-care-policy-handbook-2021-2026">Welsh Government 2021</link></text><text>). Emergency and Acute Care Wales (November 2026) aims to support older and frail people, people with dementia and those approaching the end of life to stay or recover at home, without a numerical target for admissions (</text><text><link href="https://www.gov.wales/sites/default/files/publications/2026-11/emergency-and-acute-care-wales_0.pdf">Welsh Government 2026</link></text><text>). In Scotland, the Health and Care Improving Flow Plan 2026 to 2031 commits to more Hospital at Home capacity, fewer conveyances to hospital and earlier identification of frailty, also without numerical targets for admissions (</text><text><link href="https://www.gov.scot/publications/health-care-improving-flow-plan-2026-2031/">Scottish Government 2026</link></text><text>).</text></paragraph>
+ <paragraph><text>In Northern Ireland, the Health and Social Care Reset Plan (July 2025) committed to a neighbourhood model (</text><text><link href="https://www.health-ni.gov.uk/publications/health-and-social-care-reset-plan">DoH NI 2025</link></text><text>). The policy framework published in March 2026 establishes 17 Integrated Neighbourhood Teams, each serving about 115,000 people, with an initial focus on older people: earlier, proactive support, smoother discharge from hospital, and helping them to remain at home (</text><text><link href="https://www.health-ni.gov.uk/sites/default/files/2026-03/Neighbourhood%20Model%20of%20Health%20and%20Wellbeing%20in%20Northern%20Ireland%20-%20Policy%20Framework%20-%20March%202026%20-%20FINAL%20PDF.PDF">DoH NI 2026a</link></text><text>). Guidance issued in June 2026 asks trusts to move about 2% of hospital-based expenditure a year into neighbourhood services over three years from 2026/27, about £50 million a year at first. It lists fewer avoidable admissions, ED attendances and ambulance conveyances among the intended outcomes and asks GPs to use risk stratification to help prevent avoidable admissions, but sets no numerical targets for admissions and cites no evidence that these approaches reduce them (</text><text><link href="https://www.health-ni.gov.uk/sites/default/files/2026-06/Northern%20Ireland%20Neighbourhood%20Health%20and%20Wellbeing%20Three%20Year%202%25%20Guidance%20-%20June%202026.pdf">DoH NI 2026b</link></text><text>).</text></paragraph>
+ <paragraph><text>These policies assume that a substantial share of emergency admissions of older people can be prevented by care outside hospital, and in England they set numerical targets </text><text>and estimates </text><text>on that basis.</text></paragraph>
+ <paragraph heading="2"><text>Question and methods</text></paragraph>
+ <paragraph><text>Th</text><text>is review examines the assumption behind these policies. It asks what studies of why older people are admitted as emergencies show about whether those admissions could have been prevented, and what the studies recommend; and then whether the recommended changes</text><text> have reduced admissions where they have been tested elsewhe</text><text>re.</text></paragraph>
+ <paragraph><text>Twenty</text><text>-seven</text><text> primary studies are included. Each asked professionals, patients or families why particular people were admitted, or reviewed admissions case by case. Two reviews (</text><text><link href="https://eprints.whiterose.ac.uk/194495/1/afac257.pdf">Marincowitz et al. 2022</link></text><text>; </text><text><link href="https://uwe-repository.worktribe.com/OutputFile/886890">Huntley et al. 2017</link></text><text>) and one national analysis (</text><text><link href="https://health.org.uk/sites/default/files/Briefing_Emergency%20admissions_web_final.pdf">Steventon et al. 2018</link></text><text>) add context.</text><text> Other reviews, trials and evaluations are introduced where they are used.</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text>1</text><text>4</text><text> report professionals' accounts.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>5 report patients' or families' accounts, three</text><text> alongside professionals.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>3 report accounts of specific admissions from professionals and family carers.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>5</text><text> review individual admissions or ED presentations and judge whether they were preventable.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text>T</text><text>wenty</text><text> studies were found by searching from Klunder et al. 2026 and its references</text><text>, and seven by a second search; nei</text><text>the</text><text>r</text><text> search was </text><text>systematic. Full texts were read for all 2</text><text>7</text><text>. For the Danish project (Poulsen 2026), the root-cause analysis with patients and relatives is so far only a conference abstract</text><text>.</text></paragraph>
+ <paragraph><text>The</text><text> second search</text><text>,</text><text> in December 2026</text><text>, used citation searching from the included studies and two reviews, and targeted database searches. It found seven studies that meet the same inclusion rule, which are included with the first 20, and six related reviews, which are described in the appendix</text><text>.</text></paragraph>
+ <paragraph heading="3"><text>How each study was rated</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text><bold>Prevent</bold></text><text><bold>ability</bold></text><text><bold>:</bold></text><text> did the study judge admissions preventable, by whom and how often?</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Whe</bold></text><text><bold>n something could have been done differently</bold></text><text><bold>:</bold></text><text> </text><text>at the point of crisis (the decision to admit, out-of-hours care, alternatives); in ongoing care before the crisis</text><text>; or </text><text>in a recent discharge from hospital, where the person was readmitted after a discharge that was hasty, unsupported or poorly communicated</text><text>.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text>The</text><text> ratings are this review's reading of each paper; t</text><text>hey are the authors' own classifications only where stated.</text></paragraph>
+ <paragraph heading="3"><text>Limitations</text></paragraph>
+ <paragraph><text>Most studies are small and qualitative, and professionals' accounts dominate. Definitions of a preventable admission differ between studies</text><text>; the next section sets out the meanings</text><text>. </text><text>Fiv</text><text>e studies are not restricted to older people (Simmonds 2012, Lyhne 2022, Glenister 2022</text><text>, Pope 2017, and De Korte-Verhoef 2015, mean age 73). Three</text><text> concern ED presentations</text><text> or return visits</text><text>, not admissions (Driesen 2021, Bastholm-Rahmner 2024</text><text>, van den Broek 2025</text><text>). One concerns nursing home residents (McDermott 2012</text><text>), and two partly (Glette 2018, Pohontsch 2017). Four concern people near the end of life or with dementia (De Korte-Verhoef 2015, Hoare 2019, Lassa 2025, Pohontsch 2017</text><text>). Data collection spans 2008 to 2024, and four studies collected data during COVID-19.</text></paragraph>
+ <paragraph heading="2"><text>What "preventable" means</text></paragraph>
+ <paragraph><text>Studies use "preventable", "avoidable" and "inappropriate" for different things. Four meanings recur, and each answers a different question.</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text><bold>Condition lists.</bold></text><text> An admission counts as potentially preventable if its main diagnosis is an ambulatory care sensitive condition (ACSC): a condition for which timely and effective primary or community care can reduce the risk of emergency admission. The lists were built by expert consensus and differ in the conditions and codes they include. The measure describes populations, practices and areas; whether a particular admission could have been prevented can only be judged by reviewing the case (</text><text><link href="https://doi.org/10.1136/bmjqs-2018-008820">Hodgson et al. 2019</link></text><text>).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Need for hospital care on arrival.</bold></text><text> Did the person need hospital care when they were admitted? This is judged by doctors, or with structured instruments such as the Appropriateness Evaluation Protocol, which were developed in the US to decide which admissions insurers should fund. The instruments do not ask whether any alternative existed locally (</text><text><link href="https://doi.org/10.1111/hsc.12281">Thwaites et al. 2017</link></text><text>). Van den Broek 2020 and 2024 use this meaning: an older person admitted from the ED who may not have needed hospital care.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Avoidable with different care.</bold></text><text> Could the crisis, or the admission once the crisis had happened, have been avoided if care before or at that point had been different? GPs, researchers, patients or carers judge this after the event (Reed 2015, Freund 2013, Glasby 2016, Driesen 2021). Studies often do not say whether the comparison is with the services that existed locally or with services that could have existed (Thwaites et al. 2017).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Avoidable readmission.</bold></text><text> The same judgement applied to a return to hospital soon after discharge.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text>The first meaning classifies diagnoses; the other three judge individual admissions. Figures produced under different meanings measure different things.</text></paragraph>
+ <paragraph heading="2"><text>How much is preventable</text></paragraph>
+ <paragraph><text>Estimates depend on the meaning used, the</text><text> list or instrument, and who judges.</text></paragraph>
+ <paragraph heading="3"><text>Condition lists</text></paragraph>
+ <paragraph><text>In England in 2005/6, a list of 36 ambulatory care sensitive conditions covered 1.9 million of 4.66 million emergency admissions (41%). The subset of 19 conditions used by the NHS covered 35% of those, about 14% of all emergency admissions (</text><text><link href="https://doi.org/10.1016/j.puhe.2008.11.001">Purdy et al. 2009</link></text><text>). The Health Foundation gave the same 14% for 2015/16 (</text><text><link href="https://health.org.uk/sites/default/files/Briefing_Emergency%20admissions_web_final.pdf">Steventon et al. 2018</link></text><text>). The Nuffield Trust counted 492,000 emergency admissions for these conditions in 2025/26, about 8% of all emergency admissions (</text><text><link href="https://www.nuffieldtrust.org.uk/resource/what-can-local-variation-in-avoidable-emergency-admissions-tell-us">Marszalek 2026</link></text><text>). Part of the difference between these figures comes from the lists used.</text></paragraph>
+ <paragraph><text>Condition lists and case review identify different admissions. In a UK study not restricted to older people, p</text><text>ractice teams reviewed 130 randomly selected unplanned medical admissions and judged 13% potentially avoidable. The national list of ambulatory care sensitive conditions classed 28% as avoidable, and agreement between the two was fair (kappa 0.253) (</text><text><link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5931280/">Fleetcroft et al. 2018</link></text><text>).</text></paragraph>
+ <paragraph heading="3"><text>Judgements of individual admissions</text></paragraph>
+ <paragraph><text>S</text><text>even of the 27</text><text> </text><text>studies put a figure on preventability. </text><text>The highest figures came from researchers' root-cause analysis (64%, Reed 2015) and from primary care physicians auditing their own patients' admissions (41%, Freund 2013); a standard classification gave 17.5% (van den Broek 2020).</text><text> Patients put the figure at 7% to 10%</text><text> of admissions</text><text>, and admitting or ED doctors at 0% to 23%. </text><text>Patients and doctors rarely agreed on which cases were preventable (kappa 0.10 in van den Broek 2024; all three groups agreed on 4 of 100 presentations in Driesen 2021).</text></paragraph>
+ <table>
+  <row>
+   <cell header="true">
+    <paragraph><text>Study</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Who judged</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Judged preventable</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Reed et al. 2015</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Researchers' root-cause analysis</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>23 of 36 (64%) in preventable categories</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Freund et al. 2013</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Treating PCPs, case audit</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>43 of 104 ACSC admissions (41%)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Driesen et al. 2021</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>ED doctors / GPs / patients</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>23% / 21% / 10% of ED presentations; all three agreed for 4 of 100</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>van den Broek et al. 2020</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Standard classification</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>86 of 492 (17.5%); inter-rater kappa 0.5</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>van den Broek et al. 2024</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Physicians / patients or carers</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>9.7% / 7.2%; kappa 0.10</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Glasby et al. 2016</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Older people / doctors / local professionals</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>9% / 0%; professionals' rough estimates ranged from 1–10% to 41–50%</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1136/bmjopen-2024-088972">van den Broek et al. 2025</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Patients or carers</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>33 of 64 unplanned ED return visits within 30 days (51.5%)</text></paragraph>
+   </cell>
+  </row>
+ </table>
+ <paragraph><text>Patients and carers judged 33 of 64 unplanned ED return visits within 30 days (51.5%)</text><text> preventable (van den Broek 2025), while the family carers and GPs of 12 people with dementia judged almost none of their admissions preventable (Pohontsch 2017).</text></paragraph>
+ <paragraph><text>Reviews of other studies give similarly wide</text><text> ranges. Ten UK studies from 1995 to 2012 judged 9% to 32% of emergency admissions of older people inappropriate, depending on whether an instrument or clinical judgement was used (Thwaites et al. 2017). For transfers from care homes, 29 studies judged between 2% and 77% inappropriate (</text><text><link href="https://doi.org/10.1186/1471-2318-14-80">Renom-Guiteras et al. 2014</link></text><text>), and the 77 articles reviewed by </text><text><link href="https://doi.org/10.1186/s12877-019-1028-z">Lemoyne et al. 2019</link></text><text> between 4% and 55%. For readmissions, 34 studies judged a median of 27% avoidable, ranging from 5% to 79%; all but three used subjective criteria, and most used a single reviewer and no information from the community or the treating physicians (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3080556">van Walraven et al. 2011</link></text><text>).</text></paragraph>
+ <paragraph><text>One further English case review, Mytton et al. 2012, was not obtained in full. As reported by Thwaites et al. 2017, it reviewed 131 admissions (median age 84) with a GP and consultant panel and found 20.6% to 32.0% avoidable, depending on who judged or which tool was used.</text></paragraph>
+ <paragraph heading="3"><text>Variation between and within countries</text></paragraph>
+ <paragraph><text><bold>Between countries.</bold></text><text> Condition-based rates differ widely. For asthma and COPD combined, admission rates ranged from fewer than 20 per 100,000 in Costa Rica to more than 250 in Ireland, Australia, Denmark, the UK and Germany; rates for heart failure varied 12-fold across OECD countries, and for diabetes more than seven-fold (</text><text><link href="https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/avoidable-hospital-admissions_2a8e2482.html">OECD 2025</link></text><text>). The OECD notes that very low rates may partly reflect poor access to hospital care: Costa Rica has the fewest hospital beds per head among OECD countries. Judgements of individual admissions cannot be compared between countries in the same way. In the </text><text>included</text><text> studies, the highest figures came from Australia (64%) and Germany (41%) and the lowest from England (0% to 9%) and the Netherlands (7% to 23%), but each study used a different judge and method.</text></paragraph>
+ <paragraph><text><bold>Within England.</bold></text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text>Across 150 urgent and emergency care systems in 2008 to 2011, age- and sex-adjusted admission rates for 14 conditions that can often be managed without admission ranged from 1,268 to 4,359 per 100,000 a year, a 3.4-fold difference. Employment deprivation alone explained 72% of the variation; adding rurality and service factors raised this to 85% (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3888597">O'Cathain et al. 2014</link></text><text>).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Across integrated care boards, emergency admission rates for ACSCs in 2025/26 differed almost fourfold after weighting for age, sex, deprivation and need, from 3.3 per 1,000 in South East London to 12.5 in the Black Country. The author cautions against reading this as a direct measure of community care: housing, smoking, admission thresholds and the availability of alternatives may also contribute (Marszalek 2026).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Between general practices in 2011 to 2012, after adjustment for age, sex, deprivation, comorbidity and distance to A&amp;E, practices at the 90th centile had 55% more ACSC admissions than practices at the 10th, and at least twice as many for 15 of 28 conditions. Variation was smaller in older patients: 32% lower at age 70 and over than at 20 to 39 (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5198609">Busby et al. 2017</link></text><text>). Practices with high rates in 2004 still had high rates in 2017, and 58% of the variation between practices lay within commissioning areas (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7643517/">Santos et al. 2020</link></text><text>).</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>What the variation </bold></text><text><bold>mean</bold></text><text><bold>s.</bold></text><text> </text><text>Condition-based rates can be used to find areas and practices where admissions are more frequent than expected after adjustment. They cannot be used to</text><text> estimate what share of individual admissions could have been prevented, and in England most of the variation between areas follows deprivation. Variation between practices is smaller for people aged 70 and over, which is consistent with the case reviews, where most admissions of older people followed a real deterioration.</text></paragraph>
+ <paragraph heading="2"><text>Why older people are admitted</text></paragraph>
+ <paragraph><text>Across the studies, </text><text>most admissions follow an acute illness or deterioration that the person, their family and the services available at the time could not manage at home</text><text>. Five groups of reasons recur.</text></paragraph>
+ <paragraph><text><bold>1. The illness itself.</bold></text><text> In Driesen 2021, 59% of root causes were disease-related. In Freund 2013, none of 33 medical emergencies was judged avoidable, and Reed 2015 classed disease progression (8 of 36) as not preventable. Moholt 2025's participants did not see frequent admissions as unnecessary, given how ill people were.</text><text> Near the end of life, the approach of death was often not recognised or accepted (De Korte-Verhoef 2015); in dementia, falls, dehydration and infections were common reasons (Pohontsch 2017).</text><text> Nationally, the people admitted are increasingly complex: in England in 2015/16, one in three overnight emergency patients had five or more conditions, up from one in ten in 2006/07 (</text><text><link href="https://health.org.uk/sites/default/files/Briefing_Emergency%20admissions_web_final.pdf">Steventon et al. 2018</link></text><text>).</text></paragraph>
+ <paragraph><text><bold>2. </bold></text><text><bold>Care at home is judged no longer adequate</bold></text><text><bold>.</bold></text><text> Van der Kluit 2018 found that complaints </text><text>had been present for anything from hours to years</text><text>. The decision was still almost always made acutely, when home was no longer seen as adequate. Living alone, carer burden and family pressure appear in </text><text>12 studies (Klunder, Poulsen, Moholt, Moore, Longman, Glenister, van der Kluit, van den Broek 2020 and 2024, Ohta, Hoare, De Korte-Verhoef</text><text>) and in the Marincowitz 2022 review</text><text>.</text></paragraph>
+ <paragraph><text><bold>3. The decision at the point of crisis.</bold></text><text> This is the most frequent group, reported in </text><text>23 of the 27</text><text> studies.</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text>Missing information and wishes lead to admission by default (McDermott 2012, Simmonds 2012, Klunder 2026, van den Broek 2020).</text><text> In Poulsen 2026, GPs described out-of-hours doctors who did not know the patient admitting them without the GP's involvement.</text><text> Near the end of life, acute symptoms out of hours were often seen by a GP who did not know the patient, under pressure from family (De Korte-Verhoef 2015).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Alternatives are absent, full, slow to arrange or not trusted (Moore 2019, Nystrøm 2021, Walsh 2014, Moholt 2025, Glasby 2016</text><text>, Poulsen 2026</text><text>, Ohta 2024, Hoare 2019). In Hoare 2019, community nursing could not be arranged at short notice for people who died within three days of admission</text><text>. In Moore 2019, GPs noted that admission is quick to arrange and uses little GP time</text><text>.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Out-of-hours and weekend gaps: weekend attendance </text><text>was associated with twice</text><text> the odds of a preventable admission (OR 2.02) in van den Broek 2020; after-hours absence of the treating doctor recurred in Freund 2013.</text><text> GPs were not available in the evenings or on Wednesdays, when practices close (Pohontsch 2017), and rapid diagnostics, notes and outpatient follow-up were not available out of hours (Pope 2017).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Risk aversion, medico-legal fear, the 4-hour target</text><text>, busy departments and inexperience push towards admission (Simmonds 2012, McDermott 2012, Marincowitz 2022, Klunder 2026, Pope 2017, Glette 2018, Pohontsch 2017</text><text>).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>No access to expertise in older people's care when the decision is made (Walsh 2014).</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>4. Gaps in ongoing care.</bold></text><text> Reed 2015 found minimal care (8 of 36) and clinician error (5 of 36). Freund 2013 </text><text>rated most admissions involving non-adherence (11 of 21), suboptimal monitoring (6 of 7) or no treating doctor after hours (7 of 8) as avoidable</text><text>. Longman 2011 and Glenister 2022 describe poverty, cost and services that start only after an admission. Homecare staff noticed decline, but had trouble getting primary care to act (Bastholm-Rahmner 2024).</text><text> Near the end of life, problems other than pain and bleeding were not anticipated (De Korte-Verhoef 2015). Before ED return visits, patients and carers described shortfalls in GP care and no advance care planning (van den Broek 2025).</text></paragraph>
+ <paragraph><text><bold>5. The previous discharge.</bold></text><text> Hasty or Friday discharges (Moholt 2025</text><text>, Glette 2018), premature or unclear discharge (van den Broek 2024, van den Broek 2025), needs after discharge not assessed or arranged (van den Broek 2025), and missing discharge information for homecare staff (Bastholm-Rahmner 2024) were all described as leading to readmissions or ED return visit</text><text>s</text><text>.</text></paragraph>
+ <paragraph heading="2"><text>Whe</text><text>n something could have been done differently</text></paragraph>
+ <paragraph figure="studies"><text>In </text><text>23</text><text> studies, what participants</text><text> o</text><text>r</text><text> a</text><text>uthors said could have been done differently concerned</text><text> the point of crisis</text><text>;</text><text> in 1</text><text>8</text><text>,</text><text> ongoing care before the crisis</text><text>;</text><text> and in </text><text>9</text><text>, </text><text>a recent discharge from hospital</text><text>. In 1</text><text>7</text><text> studies it concerned</text><text> more than one of these.</text></paragraph>
+ <table>
+  <row>
+   <cell header="true">
+    <paragraph><text>Point in the pathway</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Studies</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Examples</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>At the point of crisis</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>23</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Missing information and wishes; no alternative open or trusted</text><text>, including community nursing at short notice</text><text>; out-of-hours gaps; out-of-hours doctors who did not know the patient; risk aversion; </text><text>busy departments and the 4-hour target; </text><text>no geriatric expertise (all but Lyhne 2022, Longman 2011</text><text>,</text><text> Glenister 2022</text><text> and van den Broek 2025</text><text>)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Ongoing care before the crisis</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>1</text><text>8</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Continuity; late recognition of decline; access to primary and community care; ACP and red-flag plans; adherence and help-seeking; costs</text><text>; support for family carers; anticipating problems near the end of life</text><text> (Klunder, Poulsen, Lyhne, Bastholm-Rahmner, Walsh, McDermott, Longman, Glasby, Glenister, Reed, Freund, van den Broek 2020, van den Broek 2024</text><text>, van den Broek 2025, Glette, De Korte-Verhoef, Hoare, Pohontsch</text><text>)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>A recent discharge from hospital (readmission)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>9</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Hasty, premature or unclear discharge; discharge home without support; no discharge information</text><text>; needs after discharge not assessed</text><text> (Klunder, Poulsen, Moholt, Bastholm-Rahmner, Glenister, Reed, van den Broek 2024</text><text>, van den Broek 2025, Glette</text><text>)</text></paragraph>
+   </cell>
+  </row>
+ </table>
+ <paragraph><text>What could have been done differently in ongoing care mostly concerned care for everyone with complex needs: continuity, access and planning. Only Freund 2013 studied</text><text> a group chosen by predicted risk.</text></paragraph>
+ <paragraph heading="2"><text>What the studies recommend</text></paragraph>
+ <paragraph><text>The recommendations concentrate on what is available when someone becomes acutely unwell, and on transitions between services. </text><text>Apart from Klunder 2026's proposal to develop prediction tools, population risk stratification is not among them.</text></paragraph>
+ <table>
+  <row>
+   <cell header="true">
+    <paragraph><text>Recommendation</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Studies recommending it</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Evidenc</text><text>e</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Alternatives to admission that can be reached at short notice, out of hours, with medical cover and diagnostics</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Moholt, Walsh, Simmonds, Moore, Nystrøm, Glasby, Bastholm-Rahmner, Driesen, van den Broek 2020, van den Broek 2024, </text><text>Pope, De Korte-Verhoef, Hoare, Pohontsch, </text><text>Klunder</text><text> (in its findings, not its conclusion)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Hospital at home gives outcomes similar to hospital for people referred for admission. UK crisis response and home support services did not reduce admissions against matched controls. In Norway, municipal acute beds with medical cover were followed by 1.9% fewer admissions at age 80 and over</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Patient information and wishes available to whoever decides at the time</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>McDermott, Simmonds, Klunder, Poulsen</text><text>, De Korte-Verhoef, Hoare</text><text>; Marincowitz review</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Shared end-of-life records were associated with fewer admissions in two observational studies; an area comparison found no difference. No trial found</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Access to expertise in older people's care, and decision support, when admission is being considered</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Walsh, McDermott, Moore, Glasby, van den Broek 2020</text><text>, Glette, Hoare, Pohontsch</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>No</text><text> evaluation found in this review</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Advance care planning that involves family and holds during a crisis; red-flag and contingency plans</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Klunder, McDermott, Reed, Driesen, van den Broek 2024, </text><text>van den Broek 2025, Glasby, De Korte-Verhoef</text><text>; Marincowitz review</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Fewer hospitalisations in care home trials (low certainty). No reduction shown for high-risk people living at home</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Continuity, a clear lead professional, and acting on what homecare staff and families notice</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Lyhne, Bastholm-Rahmner, Klunder, Glenister, Poulsen</text><text>, De Korte-Verhoef</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Higher continuity associated with fewer admissions in older people (</text><text><link href="https://doi.org/10.1136/bmj.j84">Barker et al. 2017</link></text><text>; </text><text><link href="https://bjgp.org/content/72/715/e84">Sandvik et al. 2022</link></text><text>)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Social care and home support available before a crisis, not only after admission</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Glasby (the most frequent call from its professionals), Longman, Moholt, Glenister</text><text>, Hoare</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>UK crisis response and home support services did not reduce admissions against matched controls, and two were followed by more</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Better discharge and transitions: no hasty or Friday discharges, teach-back, discharge information to homecare</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Moholt, van den Broek 2024, </text><text>van den Broek 2025, </text><text>Bastholm-Rahmner, Reed, Glenister</text><text>, Glette</text><text>, Poulsen (with Elkjær)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Structured d</text><text>ischarge planning reduced readmissions </text><text>of older people from 271 to 242 per 1,000 in trials</text></paragraph>
+   </cell>
+  </row>
+ </table>
+ <paragraph><text>Three of these recommendations apply to everyone with complex needs: continuity, social care and advance care planning. They do not require a risk score to decide who receives them. The others </text><text>concern the services and information available when someone becomes acutely ill, and discharge from hospital</text><text>.</text></paragraph>
+ <paragraph heading="2"><text>Do these changes reduce admissions?</text></paragraph>
+ <paragraph><text>None of the 2</text><text>7</text><text> studies tested its recommendations. This section reports evaluations elsewhere, in the order of the </text><text>table above: services at the point of crisis, plans for a crisis, ongoing care</text><text>, and discharge.</text></paragraph>
+ <paragraph><text>Most of these evaluations face the same problem. People are referred to a service, or selected for it, when their admissions are high, often just after a crisis. Their admissions would fall over the following months without any new service, because a period of crisis is often followed by a quieter one; this is regression to the mean. An evaluation that compares admissions before and after referral counts that fall as an effect of the service. Matched or randomised comparisons do not: in the Partnership for Older People Projects and in the Lothian care-planning study, admissions also fell sharply in the comparison groups (</text><text><link href="https://nuffieldtrust.org.uk/research/an-evaluation-of-the-impact-of-community-based-interventions-on-hospital-use">Steventon et al. 2011</link></text><text>; </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8154976">Leckcivilize et al. 2021</link></text><text>).</text></paragraph>
+ <paragraph heading="3"><text>Crisis response and home support</text></paragraph>
+ <paragraph><text>F</text><text>i</text><text>fteen of the 27 studies asked for alternatives to admission that can be reached at short notice, and five for social care and home support before a crisis. Th</text><text>e table summarises evaluations of such services in the UK and</text><text> Norway.</text></paragraph>
+ <table>
+  <row>
+   <cell header="true">
+    <paragraph><text>Study</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Service and population</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Comparison</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Result</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://nuffieldtrust.org.uk/research/an-evaluation-of-the-impact-of-community-based-interventions-on-hospital-use">Steventon et al. 2011</link></text><text> (England)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Eight Partnership for Older People Projects, including an out-of-hours and daytime crisis response service (community alarms, mobile wardens, district nurses, paramedics and community psychiatric nurses; 491 people) and intermediate care after discharge (556 people)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Matched controls; change in emergency admissions per person</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Crisis response +0.08 (not significant); intermediate care +0.23 (significant). None of the eight reduced admissions and two increased them. Admissions fell in every group, and in matched controls by similar or larger amounts. Two of the eight were also reported in </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3401405">Steventon et al. 2012</link></text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://nuffieldtrust.org.uk/research/effect-of-the-british-red-cross-support-at-home-service-on-hospital-utilisation">Georghiou and Steventon 2014</link></text><text> (England)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>British Red Cross Support at Home: practical and emotional support from volunteers and paid staff after an emergency admission; 1,573 people</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Matched controls; 6 months</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Emergency admissions 19% higher, with a similar excess of A&amp;E visits; non-emergency admissions 15% lower</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>2-hour Urgent Community Response, England (</text><text><link href="https://www.nao.org.uk/wp-content/uploads/2025/12/Primary-and-community-healthcare-support-for-people-living-with-frailty.pdf">NAO 2025</link></text><text>)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Response at home within 2 hours to a health or social care crisis</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>National evaluation in 9 sites</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Inconclusive on A&amp;E attendances and emergency admissions, with mixed effects between sites. A further analysis was due early in 2026 and was not found published. The evidence scan for the evaluation found few evaluations of the crisis response function on its own (</text><text><link href="https://www.strategyunitwm.nhs.uk/sites/default/files/2022-05/Urgent%20Community%20Response%20Evidence%20Scan%202022%20%281%29.pdf">Aldridge and Lacey 2022</link></text><text>)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.7326/M20-5688">Shepperd et al. 2021</link></text><text> (UK, 9 sites)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Geriatrician-led hospital at home with comprehensive geriatric assessment; 1,055 people aged 65 and over referred for admission</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Randomised 2:1 against hospital admission</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Living at home at 6 months 78.6% against 75.3% (RR 1.05, 95% CI 0.95 to 1.15). Fewer moved into long-term residential care; more were transferred to hospital within a month (25.7% against 19.4%)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1002/14651858.CD007491.pub3">Edgar et al. 2024</link></text><text> (Cochrane review)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Admission avoidance hospital at home; 20 trials, 3,100 patients</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Hospital admission</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Probably little or no difference in deaths; probably more people living at home at 6 months; may cost slightly less</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1136/bmjopen-2016-012892">Swanson and Hagen 2016</link></text><text>; </text><text><link href="https://doi.org/10.5334/ijic.6515">Hagen and Tjerbo 2023</link></text><text> (Norway)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Municipal acute bed units, introduced from 2012 and required in every municipality from 2016</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Staggered introduction across municipalities; national register data</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Admissions changed by −1.2% overall (95% CI −2.0% to −0.0%) and −1.9% at age 80 and over (−3.0% to −1.0%). Effects were larger with a doctor on site around the clock or a nearby emergency centre</text></paragraph>
+   </cell>
+  </row>
+ </table>
+ <paragraph><text>Two </text><text>systematic reviews found few other controlled evaluations of such services</text><text>. Of 19 controlled studies of alternatives to admission for people over 65, 11 were hospital at home, and none of those reported was a social care crisis service (</text><text><link href="https://uwe-repository.worktribe.com/OutputFile/886890">Huntley et al. 2017</link></text><text>). A review of 15 studies of home-based multidisciplinary services judged the evidence too weak in quantity and quality to guide policy (</text><text><link href="https://doi.org/10.1136/bmjopen-2019-030687">Sempé et al. 2019</link></text><text>).</text></paragraph>
+ <paragraph><text>In the UK comparisons with matched controls, crisis response and home support services did not reduce emergency admissions, and some were followed by more. </text><text>Reports that compare admissions only before and after referral can appear positive, but</text><text> </text><text>in the matched comparisons, admissions also fell after a crisis in people who received no</text><text> new service. </text><text>The only population-level reduction found was in Norway after municipal acute bed units with medical cover were introduced: 1.2% overall and 1.9% at age 80 and over.</text><text> Hospital at home replaces an admission for people already referred for one, with outcomes similar to hospital.</text></paragraph>
+ <paragraph><text>None of these evaluations recorded why each person was admitted</text><text>, so it is not known</text><text> whether care at home arranged within hours changes the decision in the situation several of the </text><text>included</text><text> studies describe: an admission made because no care could be arranged at home that day.</text></paragraph>
+ <paragraph heading="3"><text>Plans for a crisis</text></paragraph>
+ <paragraph><text>Six studies asked for information about the patient and their wishes to be available to whoever decides, and eight for advance care planning or contingency plans. </text><text>Plans for a crisis were often missing when the decision to admit was made. </text><text>In evaluations, the clearest effects are</text><text> on where people die and on admissions from care homes. Evidence that care plans for high-risk older people living at home reduce admissions is weak.</text></paragraph>
+ <paragraph heading="4"><text>What the </text><text>included</text><text> studies say about plans</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text><bold>Rarely in place or not available to the decision-maker.</bold></text><text> Reed 2015 found care plans in a minority of records, and no interviewed patient knew one existed. In Klunder 2026, one GP estimated that under a quarter of frail patients had a summary and treatment plan available out of hours, and gave time as the reason. Van der Kluit 2018 and McDermott 2012 found ACP rarely documented or mentioned. In van den Broek 2020, physicians judged that admissions, especially out of hours, could have been avoided if frail and terminally ill patients' wishes about hospital treatment had been recorded and available at the ED. In Poulsen 2026, GPs described relatives calling out-of-hours doctors who did not know the patient and admitted them.</text><text> Patients and carers listed the absence of advance care planning among the reasons for ED return visits (van den Broek 2025).</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Used when available.</bold></text><text> In McDermott 2012, one area where GPs sent patient-specific notes, such as palliative plans, to the out-of-hours service worked well. Out-of-hours GPs in Klunder 2026 valued a summary or note of treatment wishes when there was one. Professionals in Glasby 2016 valued advance care plans, and suggested a contingency plan on the record so that everyone would know what to do if care at home broke down.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Not always followed.</bold></text><text> In Lassa 2025, GPs sometimes went against an ACP when circumstances had changed. In the Marincowitz 2022 review, care home staff acted more decisively with an advance directive, but might not follow it if they judged the deterioration not life-threatening, and families could push for transfer. In Klunder 2026, a GP described plans being reopened when family or neighbours wanted something else.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph heading="4"><text>Evaluations of care plans</text></paragraph>
+ <table>
+  <row>
+   <cell header="true">
+    <paragraph><text>Study</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Plan and population</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Comparison</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Result</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3268490">Baker et al. 2012</link></text><text> (Nairn, Scotland)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>ACP for the top 1% by a local risk model plus care home patients, shared with out-of-hours and ambulance services; 96 analysed</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Risk-matched patients in another Highland practice</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Admissions among survivors fell 42.5% (87 to 50) against 23.7% in controls (80 to 61); between-group P = 0.538. Hospital deaths 3 of 16 against 11 of 15 (P = 0.007)</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8154976">Leckcivilize et al. 2021</link></text><text> (Lothian)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Hospital-based team writing care plans for people with SPARRA score 80+ or frequent ED use; frail older people redirected to other services; 954 patients</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>450 historical controls</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Admissions plus ED visits −0.36 per patient per year (95% CI −0.905 to 0.191; p = 0.087). Both groups fell sharply, which the authors attribute mainly to regression to the mean</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>England's avoiding unplanned admissions enhanced service, 2014–17</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>A register of at least 2% of patients at highest risk, identified with risk tools, each with a personalised care plan; more than £480 million spent (</text><text><link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138022/">Kingston et al. 2025</link></text><text>)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>None published</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>No published evaluation found. The </text><text><link href="https://www.nao.org.uk/wp-content/uploads/2018/02/Reducing-emergency-admissions.pdf">NAO's 2018 review</link></text><text> describes the incentive but reports no evaluation of it. It notes NHS England's own calculation that most emergency admissions come from the top 20% at risk, not the top 2%. From 2017/18 the requirement changed to identifying people aged 65+ with moderate or severe frailty. A </text><text><link href="https://www.pulsetoday.co.uk/news/contract/unplanned-admissions-des-is-failing-to-reduce-emergency-activity/">Pulse analysis</link></text><text> of HSCIC data reported higher admission rates in practices that put more patients on plans; this is cross-sectional and cannot show cause</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doaj.org/article/7ea98467398c4c3e8cb059139f8823d1">Kunonga et al. 2024</link></text><text> (review)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>ACP for older adults without life-limiting conditions; 16 studies, 4 of them RCTs</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Mixed</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>One small RCT (198 preoperative patients, 2001) reported fewer readmissions (3 against 11, p = 0.05); no other e</text><text>vidence on unplanned admissions</text><text>.</text><text> RCTs at unclear or high risk of bias</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pesquisa.bvsalud.org/sms/resource/pt/mdl-35964662">Pimsen et al. 2022</link></text><text> (review)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>ACP in nursing homes; 9 studies</text><text> (5 RCTs, 2 controlled trials, 2 pre–post), 57,180 resident</text><text>s</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Mixed</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Pooled RCTs: h</text><text>ospitalisation RR 0.54 (95% CI 0.47 to 0.63)</text><text>, rated low certainty by the authors</text><text>; no effect on ED visits</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text>Electronic palliative care coordination systems</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Shared end-of-life plans such as Coordinate My Care</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Mixed</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>A </text><text>systematic review found 26 articles (12 primary studies, 14 opinion pieces) and 4 reports, none with an</text><text> experimental design</text><text> (</text><text><link href="https://doi.org/10.1136/bmjspcare-2018-001689">Leniz et al. 20</link></text><text><link href="https://doi.org/10.1136/bmjspcare-2018-001689">20</link></text><text>). Two retrospective cohort studies compared people with and without a record. In Grampian, cancer patients with a record were less likely to be admitted when they contacted the out-of-hours service (OR 0.41, 95% CI 0.24 to 0.71). In Somerset, admission in the last 30 days of life was less likely with a record (OR 0.41, 0.28 to 0.60); in North Somerset the difference was not significant (OR 0.65, 0.33 to 1.30). Neither study had data on comorbidity or disease stage, and in the Somerset study only 12% of eligible people had a record. A 2016 evaluation comparing areas with and without these systems found no difference in admissions, hospital deaths or costs in the last year of life</text><text>. NICE's evidence review on information sharing at the end of life found no evidence on unscheduled admissions (</text><text><link href="https://ncbi.nlm.nih.gov/books/n/niceng142er9">NICE</link></text><text>)</text><text>.</text></paragraph>
+   </cell>
+  </row>
+ </table>
+ <paragraph><text>Oddy et al. 2024</text><text>, a review of risk-prediction tools used in primary care,</text><text> counted the Nairn study among deployments showing benefit, but its difference from controls was not statistically significant. Both Scottish evaluations selected high users of care, and admissions fell in both comparison groups as well.</text></paragraph>
+ <paragraph heading="3"><text>Proactive care and risk stratification</text></paragraph>
+ <paragraph><text>In 1</text><text>8</text><text> studies, what could have been done differently concerned</text><text> ongoing care before the crisis</text><text>, and six studies asked for continuity and a clear lead professional.</text><text> Evidence on continuity is observational: older patients who saw their usual GP for two more of every ten consultations had about 6% fewer ACSC admissions (</text><text><link href="https://doi.org/10.1136/bmj.j84">Barker et al. 2017</link></text><text>).</text><text> Whether changing ongoing care reduces admissions has been tested in trials of proactive care for older people</text><text>.</text></paragraph>
+ <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10962503">Palapar et al. 2024</link></text><text> pooled 18 trials of preventive primary care for older people and found no overall benefit for hospital or residential care admissions.</text><text> In subgroups, admissions were 26% lower in trials that included patient education (IRR 0.74, 95% CI 0.56 to 0.97) and 23% lower in trials that changed the setting of care (IRR 0.77, 95% CI 0.63 to 0.95).</text><text> Klunder 2026, one of the included studies, recommends patient education.</text><text> Three Dutch integrated-care trials (ACT, PoC, U-PROFIT) found no effect across a wide range of outcomes (</text><text><link href="https://academic.oup.com/ageing/article/45/5/585/1712099">Hoogendijk 2016</link></text><text>). The Health Foundation found few convincing evaluations of case management, several showing more admissions, and no convincing evidence for virtual wards (</text><text><link href="https://health.org.uk/sites/default/files/Briefing_Emergency%20admissions_web_final.pdf">Steventon et al. 2018</link></text><text>).</text></paragraph>
+ <paragraph><text>One observational study reported a fall in admissions. Frome Medical Practice in Somerset combined enhanced primary care with community support for its whole list of 28,510 patients, of all ages, from 2014 (</text><text><link href="https://bjgp.org/content/68/676/e803">Abel et al. 2018</link></text><text>). The authors describe a retrospective cohort study: they compared quarterly unplanned admissions in Frome with those of all other Somerset patients from April 2013 to December 2017, before and after the programme started. Admission rates fell by 14.0% in Frome and rose by 28.5% in the rest of Somerset. The authors fitted separate regression lines for each area before and after the start but did not test the difference between the two areas directly, and they note that five quarters before the start may be too few to establish the earlier trend. Other admission-avoidance initiatives ran elsewhere in Somerset at the same time. Patients were identified broadly: anyone a professional was concerned about, people on disease and palliative care registers, care home residents, and people flagged as high risk by a risk tool.</text></paragraph>
+ <paragraph><text>Two English new care model vanguards, Salford and South Somerset, used risk stratification to select high-risk patients. Both sites moved away from it because it was not reaching the patients they wanted. Compared with the rest of England, secondary care costs rose by £74 and £45 per registered patient per year. Admissions for ambulatory care sensitive conditions did not change in Salford and rose by about 5 per 1,000 patients per year in South Somerset. Patient experience and health status did not change (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8013794/">Stokes et al. 2021</link></text><text>).</text></paragraph>
+ <paragraph><text>Risk stratification has been tested directly in one trial. In PRISMATIC, introducing a risk prediction tool in 32 Welsh practices was followed by about 1% more emergency admissions, with more ED attendances, outpatient visits and time in hospital, and NHS costs £76 higher per patient (</text><text><link href="https://doi.org/10.1136/bmjqs-2018-007976">Snooks et al. 2019</link></text><text>). PRISMATIC 2, an interrupted time series of the introduction of these tools across England, has not yet reported; its protocol states that no high-quality study has shown them to be effective (</text><text><link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138022/">Kingston et al. 2025</link></text><text>).</text></paragraph>
+ <paragraph><text>Klunder et al. 2026, one of the included studies, proposes building prediction tools from its findings. Most of the factors it identified are not coded in routine records: carer capacity, health-seeking behaviour, cultural expectations, GP experience, out-of-hours information and available alternatives. The group's own model uses age, sex, prior admission, heart failure, polypharmacy and COPD (</text><text><link href="https://bjgp.org/content/74/746/e628">Klunder et al. 2024</link></text><text>). At its suggested threshold it would flag about a third of people aged 65 and over, of whom about one in seven would be admitted within six months (</text><text>calculated for this review</text><text> from the published sensitivity and specificity). Its effect on admissions has not been tested.</text></paragraph>
+ <paragraph heading="3"><text>Discharge</text></paragraph>
+ <paragraph><text>Eight studies asked for better discharge and transitions: no hasty or Friday discharges, checking that patients have understood, and discharge information for homecare staff</text><text>. In trials, a structured discharge plan tailored to the individual reduced readmissions of older people with a medical condition from 271 to 242 per 1,000 over about three months (RR 0.89, 95% CI 0.81 to 0.97; 17 trials, 5,126 people; moderate certainty) and shortened the first stay by 0.73 days (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8867723">Gonçalves-Bradley et al. 2022</link></text><text>). Across 42 trials in adults of all ages, interventions around discharge reduced readmissions within 30 days (RR 0.82, 95% CI 0.73 to 0.91). More complex interventions, and those that supported patients' capacity to look after themselves after discharge, were more effective, and trials published since 2002 found smaller effects than earlier ones (</text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4249925">Leppin et al. 2014</link></text><text>). Two English services that supported people at home after an emergency admission were followed by more emergency admissions than in matched controls: intermediate care in the Partnership for Older People Projects, and the British Red Cross Support at Home service (see </text><text>Crisis response and home support</text><text>, above).</text></paragraph>
+ <paragraph heading="2"><text>Conclusions</text></paragraph>
+ <paragraph><text>Some emergency admissions of older people could have been prevented, but how many depends on the definition used and on who judges. Judgements of individual admissions mostly put the figure below a quarter, and patients and doctors rarely agreed on which admissions they were. Condition-based rates vary several-fold between countries and areas, but in England most of the variation between areas follows deprivation, and the rates do not identify which admissions could have been prevented.</text></paragraph>
+ <paragraph><text>In most of the 27 studies, what participants or authors said could have been done differently concerned the point of crisis: whether the person deciding had information about the patient and their wishes, whether care could be arranged at home that day, out-of-hours cover, and expertise in older people's care. Fewer studies concerned ongoing care, and fewer still a recent discharge.</text></paragraph>
+ <paragraph><text>Of the changes tested elsewhere, structured discharge planning has the most consistent evidence: a small reduction in readmissions of older people. Proactive care for older people at home, care plans for people selected by risk, risk stratification and crisis response services have not reduced admissions against controls, and in the one trial of a risk tool, admissions rose. The exceptions are subgroups of trials that included patient education or changed the setting of care, Norway's acute bed units with medical cover (1.9% fewer admissions at age 80 and over), and advance care planning in care homes (low-certainty evidence). Hospital at home replaces an admission for people already referred for one. No evaluation of a crisis service recorded why each person was admitted, so none shows whether care arranged at home within hours changes the decision that the studies describe most often.</text></paragraph>
+ <paragraph><text>This bears directly on current policy</text><text>. The Neighbourhood Health Framework's target of 10% fewer non-elective admissions by March 2029 applies to people with mid to severe frailty in a care home or housebound, and to people at the end of life. For care home residents and people at the end of life, advance care planning and shared plans are associated with fewer admissions, on low-certainty or observational evidence. For frail people living at home, the means the framework names, including risk stratification and urgent community response, have not been shown to reduce admissions, and the earlier national target under the Better Care Fund was not met.</text><text> The neighbourhood support teams announced in November 2026 combine proactive identification of the most frail with a named contact, a care plan and a crisis response; case management and care plans for people selected by risk, the closest equivalents that have been evaluated, have not reduced admissions against controls. Northern Ireland's guidance asks GPs to use risk stratification, which in the one trial was followed by more admissions.</text><text> The measures that studies of why people are admitted recommend most often (care that can be arranged at home the same day, information available to whoever decides, out-of-hours cover and safer discharge) apply to anyone who becomes acutely unwell and do not depend on predicting who will be admitted.</text></paragraph>
+ <paragraph><text>Two kinds of evidence are missing. Evaluations of same-day services would need to record, for each person, why admission was being considered and what was available at that moment, and to compare them with matched controls or with areas where the service started later. Targets for reducing admissions would need an estimate of how many admissions in the target groups could have been prevented, judged case by case with patients, families and the professionals involved; none of the case-review studies here gives such a figure for care home residents, housebound people or people at the end of life in the UK.</text></paragraph>
+ <paragraph heading="2"><text>Appendix: studies and reviews</text></paragraph>
+ <paragraph><text>Details of the 2</text><text>7 included</text><text> studies, other reviews, and papers not obtained in full.</text></paragraph>
+ <paragraph heading="3"><text>The 27 studies</text></paragraph>
+ <paragraph><text>S</text><text>even of the 27</text><text> studies put a figure on preventability, ranging from 0% to 64% depending on who judged and how. None tested whether the people admitted could have been identified in advance</text><text>.</text></paragraph>
+ <table>
+  <row>
+   <cell header="true">
+    <paragraph><text>Study</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Setting and participants</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Main reasons for admission found</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>Preventable?</text></paragraph>
+   </cell>
+   <cell header="true">
+    <paragraph><text>What it recommends</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><bold>Professionals' accounts</bold></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1080/13814788.2026.2650928">Klunder et al. 2026</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 4 focus groups, 10 GPs and 12 nurses or case managers; 2021</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Multimorbidity; carer capacity; health-seeking; cultural expectations; discontinuity; missing information out of hours; poor discharge coordination; no alternatives</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Information access, continuity, ACP</text><text>, patient education</text><text>; build prediction tools</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1080/07370016.2026.2708347">Poulsen et al. 2026</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Denmark; 7 GPs and 7 home nurses interviewed about 10 specific admissions of people aged 65+ receiving home care; 2023–24</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Multimorbidity with rapid deterioration; home staff who did not know the patient; observation notes not followed up; relatives pressing for admission; out-of-hours doctors who did not know the case; no temporary care place</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Admission seen as rarely optimal but sometimes the only option</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Shared care plans across providers; a clear lead; team-based working</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12374330/">Moholt et al. 2025</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Norway; 6 focus groups, 26 municipal staff; frequent admitters; 2020–21</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Advanced illness; frailty; living alone; hasty discharges, especially on Fridays; no night home care; few short-term beds</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Mostly not unnecessary given severity; some due to hasty discharge</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Round-the-clock municipal care; joint discharge routines</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://vbn.aau.dk/files/474988754/Lyhne_Bjerrum_J_rgensen_2022_._Person_centred_care_to_prevent_hospitalisations_a_focus_group_study_addressing_the_views_of_healthcare_providers.pdf">Lyhne et al. 2022</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Denmark; 5 focus groups, 27 primary care staff including 4 GPs; 2019; all ages</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Mental, social and physical needs interacting; tools that record only physical illness; poor continuity; unclear roles</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Continuity; repeated home visits; clear roles; training</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/11027288">Bastholm-Rahmner et al. 2024</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Sweden; 12 homecare workers; 2022; ED visits</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Gradual decline seen by homecare staff; anxiety and loneliness; primary care hard to reach; no discharge information</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Routes to escalate to primary care; training; out-of-hours advice; discharge information</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://eprints.soton.ac.uk/365904/1/IJOPN_20professional_20interviews.pdf">Walsh et al. 2014</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 20 health and social care professionals</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Frailty; social crises; atypical presentations; little proactive chronic disease care; risk aversion; few alternatives; no geriatric expertise</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>No agreement on causes</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Community nursing and intermediate care capacity; geriatric expertise at decision points</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://bjgp.org/content/62/604/e750">Simmonds et al. 2012</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 19 professionals in primary, secondary, community and emergency care; all ages</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Poor information flow; risk aversion; the 4-hour target; few weekend alternatives</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Some seen as unnecessary; not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Shared risk management; communication and IT; 24-hour care</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1093/fampra/cmy083">Moore et al. 2019</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>UK; 28 GPs; older adults with infection; 2015–16</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Clinical severity; living alone or without care more likely to be admitted; gut instinct and risk; admission quick to arrange; alternatives slow, full, or closed out of hours</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Decision support; easier access to larger alternatives</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3404331">McDermott et al. 2012</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 21 GPs; nursing home residents</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Missing information leading to default admission; home staff capability; medico-legal fear; workload; GP experience</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Some accepted as avoidable</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Care plans and documentation; home staff training; decision support</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://link.springer.com/article/10.1186/s12913-021-06444-x">Nystrøm et al. 2021</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Norway; 21 primary care physicians; 2020</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Wish for hospital diagnostics; doubts about the alternative's competence; no doctor there at night</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Better staffing of, and information about, alternatives</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://bjgpopen.org/content/9/1/BJGPO.2024.0074">Lassa et al. 2025</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 13 GPs; dementia with acute illness; 2020–21</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Fluctuating capacity; incomplete ACPs; family disagreement; workload</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Recognise GPs' discretion; build relationships early</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3203046">Longman et al. 2011</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Rural Australia; 15 community providers; 3+ admissions a year</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Complex services; poor access; poverty; distance; services offered only after admission; fear and wish for independence</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Many seen as avoidable; not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Help to navigate services; access before a crisis</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1136/bmjopen-2016-011543">Pope et al. 2017</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 3 acute trusts; 11 ED doctors, 3 ED nurses, 3 managers, 4 inpatient doctors; all ages</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Busy department, time of day, senior support and the 4-hour target; doubt that the patient would be safe at home, especially at weekends; no rapid diagnostics, notes or outpatient follow-up out of hours; patient preference</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified. Three informants estimated that 15% to 25% of admissions were social admissions</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Hot clinics and rapid diagnostics; better liaison between the ED and community and social services</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1186/s12913-018-3538-3">Glette et al. 2018</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Norway; 2 municipalities; 20 GPs and nursing home physicians; 40 hours of observation in nursing home meetings; readmissions of people over 67</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Hospitals passing responsibility to municipalities early; poor coordination and information at discharge, such as complex patients discharged on Friday afternoons; workload and time pressure, especially out of hours; patient and family wishes; nurse staffing and competence; physician inexperience</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Better communication between hospital and municipality at discharge; support for inexperienced physicians</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><bold>Patients' and families' accounts</bold></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6303984/">van der Kluit et al. 2018</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 21 frail inpatients aged 70+ and relatives</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>A point at which home was no longer adequate; complaints present for hours to years; carer burden; trust in hospital</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not judged; ACP rarely documented</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Involve older people in decisions and their goals</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://research.birmingham.ac.uk/files/30179606/Final_report.pdf">Glasby et al. 2016</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 104 older people; 45 doctors' surveys; about 60 professionals</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Mixed medical, social and psychological causes; delayed help-seeking; social care absent until crisis</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>9% of older people thought hospital was not the right place; 0% of doctors; local professionals' estimates ranged from 1–10% to 41–50%</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>More accessible social care (most frequent call); joint health and social care; geriatric expertise; ACP and contingency plans</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10241033">Glenister et al. 2022</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Rural Australia; 9 patients, 16 professionals; COPD, heart failure, diabetes</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Social hardship; living alone; cost of care; weak continuity and discharge planning</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Patients did not see admissions as avoidable</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Address costs, continuity and integration</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1136/bmjopen-2024-088972">van den Broek et al. 2025</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 2 EDs; 64 patients aged 70+ (or carers) with an unplanned ED return visit within 30 days; 2022 to 2023</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Complaints not adequately treated at the first visit; premature discharge; needs after discharge not assessed or arranged; patient and carer behaviour; no advance care planning; shortfalls in GP care</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>33 of 64 (51.5%) by patients or carers; the </text><text>59.5% given in the paper's discussion cannot be reproduced from its reported numbers (33 of the 63 who gave a view is 52.4%)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Family consultations during admission; better coordination and information to primary care after discharge; advance care planning</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.7759/cureus.51966">Ohta et al. 2024</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Japan; rural community hospital; 7 hospital generalists, 9 patients admitted more than once, 12 family members or relatives</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Social needs beyond medical criteria; unpredictable decline; no one able to provide care at home; remoteness and winter travel; bed occupancy, which both limited and encouraged admission; family fear of deterioration</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not judged. The authors argue there is no absolute standard for a correct admission</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Medical education that includes social factors in admission decisions</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><bold>Accounts of specific admissions from professionals and family carers</bold></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1371/journal.pone.0118971">De Korte-Verhoef et al. 2015</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 30 people who died non-suddenly, 20 of them admitted in their last 3 months; 26 GPs, 15 nurses, 18 family carers; all ages (mean 73)</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Approach of death not recognised or accepted; acute symptoms out of hours with a GP who did not know the patient, under family pressure; problems other than pain and bleeding not anticipated; carer exhaustion; poor continuity</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not quantified; ways of avoiding admission identified</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>GP and community nurses working as a team from when death is recognised; anticipatory discussions and as-needed medication; patient wishes recorded for out-of-hours services; night care; continuity</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.3399/bjgp19X704561">Hoare et al. 2019</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>England; 9 people over 65 who died within 3 days of admission to one hospital; 30 staff (GPs, a community nurse, ambulance, A&amp;E and ward doctors) and 3 next of kin; 2012 to 2013</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Community nursing not available at short notice; family carers whose care had exceeded their capacity: physical demands, inexperience, exhaustion</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Not judged. The authors question the labels avoidable and inappropriate</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Community nursing available day and night; hospice at home and similar services; support for family carers; information sharing; GP confidence in palliative care</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1186/s12913-017-2484-9">Pohontsch et al. 2017</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Germany; 12 people with dementia (6 at home, 6 in nursing homes) admitted in the previous year; 12 family carers, 12 GPs, 5 nursing staff</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Falls, dehydration, general deterioration, infections and planned procedures; inability to report symptoms; GP not available in the evenings or on Wednesdays, when practices close; nursing home staff training and fear of legal consequences; care at home not paid for</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Almost none, in the view of family carers and GPs</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Better-trained nursing home staff; a 24-hour GP emergency service; payment for home visits and monitoring at home; hospital wards prepared for people with dementia</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><bold>Case reviews and preventability studies</bold></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+   <cell>
+    <paragraph />
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4662024">Reed et al. 2015</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Australia; 36 admissions aged 70+; patients, 17 GPs, 14 relatives, 12 others</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Minimal care 8; disease progression 8; home care access 6; complexity 5; clinician error 5; delayed care-seeking 4</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>23 of 36 in categories judged potentially preventable</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Red-flag care plans; home visits; fewer errors</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://www.annfammed.org/content/11/4/363.full.pdf">Freund et al. 2013</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Germany; 104 ACSC admissions in patients above the 90th centile of predicted risk; 12 PCPs; 2008 data</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Patient factors in 80% (non-adherence, delayed help-seeking); medical emergencies; no treating doctor after hours; monitoring</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>43 of 104 (41%) by PCPs; none of 33 emergencies</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>After-hours care; monitoring; adherence; help-seeking</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://doi.org/10.1136/bmjopen-2020-040431">van den Broek et al. 2020</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 492 admissions aged 70+; two hospitals</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Self-management; admission on social and moral grounds, including family pressure; late recognition of decline in the community; slow hospital diagnostics; no out-of-hours community care; no information on patients' wishes at the ED</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>86 (17.5%) by a standard method; inter-rater kappa 0.5</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>ED liaison to arrange outpatient alternatives; out-of-hours rehabilitation and end-of-life protocols; geriatrician input; training in geriatric emergency medicine</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://link.springer.com/10.1186/s12877-024-05267-9">van den Broek et al. 2024</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 773 admissions aged 70+; three hospitals; 2022</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Too little home support; suboptimal community care; hospital errors and premature discharge; out-of-hours timing; delayed help-seeking</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>7.2% by patients or carers; 9.7% by physicians; kappa 0.10</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>ED liaison; 24/7 community rehabilitation; teach-back at discharge; ACP</text></paragraph>
+   </cell>
+  </row>
+  <row>
+   <cell>
+    <paragraph><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8340285">Driesen et al. 2021</link></text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Netherlands; 100 ED presentations aged 70+</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Root causes 59% disease, 18% patient, 11% organisational, 10% staff</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>10% by patients; 21% by GPs; 23% by ED doctors; all three agreed for 4</text></paragraph>
+   </cell>
+   <cell>
+    <paragraph><text>Urgent outpatient care; ACP; geriatric nurse; ED observation unit</text></paragraph>
+   </cell>
+  </row>
+ </table>
+ <paragraph><text>Poulsen et al. 2026 reports the professional interviews from a Danish project whose root-cause analysis, with patients and relatives, is so far published only as a conference abstract (</text><text><link href="https://reference-global.com/article/10.5334/ijic.ICIC25144">Elkjær et al. 2026</link></text><text>). That analysis reports patient, organisational, technical and staff factors, including incomplete feedback between GPs and community nurses.</text></paragraph>
+ <paragraph heading="3"><text>Other reviews</text></paragraph>
+ <paragraph><text>No review was found that brings together professional, patient and case-review studies of why older people living at home are admitted, or that asks whe</text><text>n something could have been done differently</text><text>. Six reviews cover parts of the question. Marincowitz et al. 2022, on care homes, is used above.</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text><bold><link href="https://doi.org/10.1111/hsc.12281">Thwaites et al. 2017</link></bold></text><text> (UK), by the team that went on to publish Glasby 2016. Ten studies from 1995 to 2012 of rates of inappropriate emergency admission of older people. Rates ranged from 9% to 32%, depending on whether a structured instrument such as the Appropriateness Evaluation Protocol or clinical judgement was used; one study judged all admissions appropriate. Only two of the ten included patients' views. The authors conclude that definitions are inconsistent and that the instruments take no account of the alternatives available locally.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold><link href="https://doi.org/10.1177/02692163241269671">Davies et al. 2024</link></bold></text><text> (last year of life). 18 studies, 14 of them qualitative, of how primary care clinicians decide on admission. Six themes: the views of other stakeholders, clinician attributes, how clinicians read events, whether the current setting and the alternatives were adequate, system factors, and continuity. Its studies include </text><text>four of the 27 (Simmonds 2012, Moore 2019, McDermott 2012, Glette 2018)</text><text>.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold><link href="https://doi.org/10.1093/ageing/afaf383">Thissen et al. 2026</link></bold></text><text> (dementia</text><text>). A meta-ethnography of 19 qualitative studies from 2000 to 2023</text><text> of crises in dementia at home, nine of them from the UK. Fifteen include carers' accounts, 13 professionals' and five those of people with dementia; Pohontsch 2017 is among them</text><text>. Crises followed </text><text>ei</text><text>the</text><text>r an acute disruption, such as an infection or a fall, or a build-up of slower changes, including carers becoming overburdened. P</text><text>rofessionals, carers and the person </text><text>then weigh</text><text> safety against autonomy. </text><text>Crises were more often managed at home where there was enough home care, a trusted long-term case manager or care team, and support for carers such as day care and respite. Fragmented, under-resourced services, no primary care outside office hours and no emergency beds made admission more likely, and home care or a nursing home place was sometimes easier to arrange after an admission or ED visit. The review cites two systematic reviews that found insufficient evidence that interventions consistently reduce hospital admissions of people with dementia</text><text>.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold><link href="https://doi.org/10.1186/s12877-019-1028-z">Lemoyne et al. 2019</link></bold></text><text> (nursing homes). 77 articles on transfers from nursing homes to EDs, of which 4% to 55% were classified as inappropriate. Advance directives were usually unavailable, relatives often pressed for transfer, and GPs were often not available.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold><link href="https://doi.org/10.1111/jocn.17165">Merrick et al. 2025</link></bold></text><text> (long-term care). 39 studies published since 2017, mostly of risk factors: frailty, hypotensive medication, falls and poor nutrition, with admission most likely in the first year of residence.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold><link href="https://doi.org/10.1101/2025.03.06.25323302">Eusebio and Leary 2025</link></bold></text><text> (UK; preprint, not peer reviewed). A hermeneutic review of 82 UK papers from 2014 to 2024 on avoidable admissions of adults, covering social determinants, service delivery, comorbidity and interventions. It concludes that no single intervention works across settings and that hospital, primary and community care need to be better integrated.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph heading="3"><text>Papers not obtained in full</text></paragraph>
+ <paragraph><text>Of the 2</text><text>7</text><text>, one has not been read in full:</text></paragraph>
+ <list kind="check">
+  <listItem>
+   <paragraph><text><bold>Elkjær et al. 2026</bold></text><text> (</text><text><link href="https://reference-global.com/article/10.5334/ijic.ICIC25144">conference abstract</link></text><text>): the Danish root-cause analysis with patients and relatives is published only as an abstract, with preliminary results. Check whether a full paper has appeared.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text>The sources in the section on crisis response and home support</text><text> were read as abstracts, summaries or extracts of the full reports.</text></paragraph>
+ <paragraph><text>From the second search, these were not read in full:</text></paragraph>
+ <list kind="bullet">
+  <listItem>
+   <paragraph><text><bold>Mytton et al. 2012</bold></text><text> (</text><text><link href="https://doi.org/10.12968/bjhc.2012.18.11.597">link</link></text><text>): English case review of 131 admissions; figures taken from Thwaites et al. 2017.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Rasmussen et al. 2023</bold></text><text> (</text><text><link href="https://doi.org/10.1007/s41999-023-00799-6">link</link></text><text>): Danish survey of patients, relatives and professionals on what contributed to readmissions of older medical patients; cited by Poulsen 2026.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Kolk et al. 2021</bold></text><text> (</text><text><link href="https://doi.org/10.1186/s12889-021-11755-z">link</link></text><text>): Dutch interview study of older patients' views on frequent ED visits; cited by Poulsen 2026.</text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text><bold>Dementia studies in Thissen et al. 2026</bold></text><text> that may meet the inclusion rule but were not read here: Sadak et al. 2017 (US; 20 family carers on potentially preventable hospitalisations), Williamson et al. 2023 (UK; people with dementia and carers on community care and ED use), Jacobsohn et al. 2019 and Beck et al. 2021 (US; professionals and carers on ED use), and Toot et al. 2013 (UK; causes of crises)</text><text>.</text></paragraph>
+  </listItem>
+ </list>
+ <paragraph heading="2"><text>References</text></paragraph>
+ <paragraph><text><bold>Studies of why people are admitted</bold></text><text><bold>: first search (</bold></text><text><bold>20)</bold></text></paragraph>
+ <list kind="ordered">
+  <listItem>
+   <paragraph><text>Bastholm-Rahmner P, Bergqvist M, Modig K, Gustafsson LL, Schmidt-Mende K. Homecare workers: an untapped resource in preventing emergency department visits among older individuals? A qualitative interview study from Sweden. BMC Geriatr 2024;24:350. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/11027288">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Driesen B, et al. Root causes and preventability of emergency department presentations of older patients: a prospective observational study. BMJ Open 2021;11(8):e049543. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8340285">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Poulsen TE, Orbesen D, Hoffmann E, Nørgaard B, Elkjær M, Abrahamsen C. Primary healthcare providers' perspectives on factors contributing to acute admissions among older adults: a qualitative study. J Community Health Nurs 2026;43(4):330–343. doi:10.1080/07370016.2026.2708347. Companion conference abstract: Elkjær M, et al. Emergency department admissions among older patients with frailty: a root cause analysis. Int J Integr Care 2026;26(S1):144</text><text>. </text><text><link href="https://reference-global.com/article/10.5334/ijic.ICIC25144">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Freund T, Campbell SM, Geissler S, Kunz CU, Mahler C, Peters-Klimm F, Szecsenyi J.</text><text> Strategies for reducing potentially avoidable hospitalizations for ambulatory care-sensitive conditions.</text><text> Ann Fam Med 2013;11(4):363–370. </text><text><link href="https://www.annfammed.org/content/11/4/363.full.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Glasby J, Littlechild R, Thwaites R, Le Mesurier N, Oliver D, Jones S, Wilkinson I. Who knows best? Older people's contribution to understanding and preventing avoidable hospital admissions. HSMC, University of Birmingham; 2016. </text><text><link href="https://research.birmingham.ac.uk/files/30179606/Final_report.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Glenister K, Archbold T, Moran A, Kidd D, Wilson S, Disler R. Understanding potentially avoidable hospitalisations in a rural Australian setting from the perspectives of patients and health professionals: a qualitative study and logic model. Integr Healthc J 2022;4(1):e000124. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10241033">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Klunder JH, Kooijmans ECM, Joling KJ, Maarsingh OR, van Hout HPJ. What affects unplanned hospital admissions in older adults according to primary healthcare professionals? A focus group study. Eur J Gen Pract 2026;32(1):2650928. </text><text><link href="https://doi.org/10.1080/13814788.2026.2650928">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Lassa S, Burton C, Dickson JM. GPs' experience of difficult decisions in people with dementia who have an acute illness: a qualitative, semi-structured interview study. BJGP Open 2025;9(1). </text><text><link href="https://bjgpopen.org/content/9/1/BJGPO.2024.0074">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Longman JM, Singer JB, Gao Y, et al. Community based service providers' perspectives on frequent and/or avoidable admission of older people with chronic disease in rural NSW: a qualitative study. BMC Health Serv Res 2011;11:265. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3203046">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Lyhne CN, Bjerrum M, Jørgensen MJ. Person-centred care to prevent hospitalisations: a focus group study addressing the views of healthcare providers. BMC Health Serv Res 2022;22(1):801. </text><text><link href="https://vbn.aau.dk/files/474988754/Lyhne_Bjerrum_J_rgensen_2022_._Person_centred_care_to_prevent_hospitalisations_a_focus_group_study_addressing_the_views_of_healthcare_providers.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>McDermott C, Coppin R, Little P, Leydon G. Hospital admissions from nursing homes: a qualitative study of GP decision making. Br J Gen Pract 2012;62(601):e538–e545. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3404331">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Moholt J-M, Arntzen C, Høyem A, Blix BH. Municipal healthcare providers' perceptions of reasons for frequent and unplanned hospital admissions among home-dwelling older adults: a Norwegian focus group study. BMC Geriatr 2025;25(1):654. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12374330/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Moore A, Croxson C, McKelvie S, Lasserson D, Hayward G. General practitioners' attitudes and decision making regarding admission for older adults with infection: a UK qualitative interview study. Fam Pract 2019;36(4):493–500. </text><text><link href="https://doi.org/10.1093/fampra/cmy083">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Nystrøm V, Lurås H, Midlöv P, et al. What if something happens tonight? A qualitative study of primary care physicians' perspectives on an alternative to hospital admittance. BMC Health Serv Res 2021;21(1):447. </text><text><link href="https://link.springer.com/article/10.1186/s12913-021-06444-x">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Reed RL, Isherwood L, Ben-Tovim D. Why do older people with multi-morbidity experience unplanned hospital admissions from the community: a root cause analysis. BMC Health Serv Res 2015. doi:10.1186/s12913-015-1170-z. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4662024">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Simmonds RL, Shaw A, Purdy S. Factors influencing professional decision making on unplanned hospital admission: a qualitative study. Br J Gen Pract 2012;62(604):e750–e756. </text><text><link href="https://bjgp.org/content/62/604/e750">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>van den Broek S, Heiwegen N, Verhofstad M, Akkermans R, van Westerop L, Schoon Y, Hesselink G. Preventable emergency admissions of older adults: an observational mixed-method study of rates, associative factors and underlying causes in two Dutch hospitals. BMJ Open 2020;10(11):e040431. </text><text><link href="https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33444202&amp;resultType=core&amp;format=json">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>van den Broek S, Sir O, Barten D, Westert G, Hesselink G, Schoon Y. Patient, caregiver and professional views on preventable emergency admissions of older patients, a multi-method study in three Dutch hospitals. BMC Geriatr 2024;24:673. </text><text><link href="https://link.springer.com/10.1186/s12877-024-05267-9">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>van der Kluit MJ, Dijkstra GJ, de Rooij SE. The decision-making process for unplanned admission to hospital unveiled in hospitalised older adults: a qualitative study. BMC Geriatr 2018. doi:10.1186/s12877-018-1013-y. </text><text><link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6303984/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Walsh B, Lattimer V, Wintrup J, Brailsford SC. Professional perspectives on systemic barriers to admission avoidance: learning from a system dynamics study of older people's admission pathways. Int J Older People Nurs 2014. doi:10.1111/opn.12056. </text><text><link href="https://eprints.soton.ac.uk/365904/1/IJOPN_20professional_20interviews.pdf">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>Reviews, trials and context</bold></text></paragraph>
+ <list kind="ordered" start="21">
+  <listItem>
+   <paragraph><text>Abel J, Kingston H, Scally A, et al. Reducing emergency hospital admissions: a population health complex intervention of an enhanced model of primary care and compassionate communities. Br J Gen Pract 2018;68(676):e803–e810. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6193793/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Barker I, Steventon A, Deeny SR. Association between continuity of care in general practice and hospital admissions for ambulatory care sensitive conditions: cross sectional study of routinely collected, person level data. BMJ 2017;356:j84. </text><text><link href="https://doi.org/10.1136/bmj.j84">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Ho</text><text>ogendijk EO. How effective is integrated care for community-dwelling frail older people? The case of the Netherlands. Age Ageing 2016;45(5):587–590</text><text>. </text><text><link href="https://academic.oup.com/ageing/article/45/5/585/1712099">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Huntley AL, Chalder M, Shaw ARG, et al. A systematic review to identify and assess the effectiveness of alternatives for people over the age of 65 who are at risk of potentially avoidable hospital admission. BMJ Open 2017;7:e016236. </text><text><link href="https://uwe-repository.worktribe.com/OutputFile/886890">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Klunder JH, et al. Predicting unplanned admissions to hospital in older adults using routinely recorded general practice data: development and validation of a prediction model. Br J Gen Pract 2024;74(746):e628–e636. </text><text><link href="https://bjgp.org/content/74/746/e628">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Marincowitz C, Preston L, Cantrell A, Tonkins M, Sabir L, Mason S. What influences decisions to transfer older care-home residents to the emergency department? A synthesis of qualitative reviews. Age Ageing 2022;51(11):afac257. </text><text><link href="https://eprints.whiterose.ac.uk/194495/1/afac257.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Oddy C, Zhang J, Morley J, Ashrafian H. Promising algorithms to perilous applications: a systematic review of risk stratification tools for predicting healthcare utilisation. BMJ Health Care Inform 2024;31(1):e101065. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11191805">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Palapar L, Blom JW, Wilkinson-Meyers L, Lumley T, Kerse N. Preventive interventions to improve older people's health outcomes: systematic review and meta-analysis. Br J Gen Pract 2024;74(741):e208–e218. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10962503">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Sandvik H, Hetlevik Ø, Blinkenberg J, Hunskaar S. Continuity in general practice as predictor of mortality, acute hospitalisation, and use of out-of-hours care: a registry-based observational study in Norway. Br J Gen Pract 2022;72(715):e84–e90. </text><text><link href="https://bjgp.org/content/72/715/e84">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Snooks H, Bailey-Jones K, Burge-Jones D, et al. Effects and costs of implementing predictive risk stratification in primary care: a randomised stepped wedge trial. BMJ Qual Saf 2019;28(9):697. </text><text><link href="https://cronfa.swansea.ac.uk/Record/cronfa44479/Download/0044479-06112018113702.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Steventon A, Deeny S, Friebel R, Gardner T, Thorlby R. Briefing: Emergency hospital admissions in England: which may be avoidable and how? The Health Foundation; 2018. </text><text><link href="https://health.org.uk/sites/default/files/Briefing_Emergency%20admissions_web_final.pdf">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>Care plans and other additions</bold></text></paragraph>
+ <list kind="ordered" start="34">
+  <listItem>
+   <paragraph><text>Baker A, </text><text>Leak P, Ritchie LD, Lee AJ, Fielding S. Anticipatory care planning and integration: a primary care pilot study aimed at reducing unplanned hospitalisation</text><text>. Br J Gen Pract 2012;62(595):e113</text><text>–e120</text><text>. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3268490">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Fleetcroft R, Hardcastle A, Steel N, Price GM, Purdy S, Lipp A, Myint PK, Howe A. Does practice analysis agree with the ambulatory care sensitive conditions' list of avoidable unplanned admissions? A cross-sectional study in the East of England. BMJ Open 2018;8:e020756. </text><text><link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5931280/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Kingston M, Snooks H, et al. Emergency admission predictive risk stratification models: assessment of implementation consequences (PRISMATIC 2): protocol for a mixed methods study. BJGP Open 2025. doi:10.3399/BJGPO.2024.0182. </text><text><link href="https://ueaeprints.uea.ac.uk/101054/1/Kingston_etal_BJGPOpen.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Kunonga TP, Thomson KH, Beyer FR, Dawson S, Brittain K, Craig D. A mixed methods systematic review of the effectiveness, acceptability, and feasibility of advanced care plans for older adults without life-limiting conditions. J Long Term Care 2024</text><text>:383–402. doi:10.31389/jltc.327</text><text>. </text><text><link href="https://doaj.org/article/7ea98467398c4c3e8cb059139f8823d1">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Leckcivilize A, McNamee P, Cooper C, Steel R. Impact of an anticipatory care planning intervention on unscheduled acute hospital care using difference-in-difference analysis. BMJ Health Care Inform 2021;28:e100305. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8154976">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Leniz J, Weil A, Higginson IJ, et al. Electronic palliative care coordination systems (EPaCCS): a systematic review. BMJ Support Palliat Care 20</text><text>20;10:68–78</text><text>. doi:10.1136/bmjspcare-2018-001689. </text><text><link href="https://doi.org/10.1136/bmjspcare-2018-001689">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>National Guideline Centre for NICE. End of life care for adults: service delivery. Evidence review: information sharing. </text><text><link href="https://ncbi.nlm.nih.gov/books/n/niceng142er9">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Pimsen A, Kao C-Y, Hsu S-T, Shu B-C. The effect of advance care planning intervention on hospitalization among nursing home residents: a systematic review and meta-analysis. J Am Med Dir Assoc 2022;23(9):1448–1460.e1. </text><text><link href="https://pesquisa.bvsalud.org/sms/resource/pt/mdl-35964662">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Pulse. Unplanned admissions DES is failing to reduce emergency activity. </text><text><link href="https://www.pulsetoday.co.uk/news/contract/unplanned-admissions-des-is-failing-to-reduce-emergency-activity/">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <list kind="ordered" start="43">
+  <listItem>
+   <paragraph><text>National Audit Office. Reducing emergency admissions. HC 833, Session 2017–2019. 2 March 2018. </text><text><link href="https://www.nao.org.uk/wp-content/uploads/2018/02/Reducing-emergency-admissions.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Stokes J, Shah V, Goldzahl L, Kristensen SR, Sutton M. Does prevention-focused integration lead to the triple aim? An evaluation of two new care models in England. J Health Serv Res Policy 2021;26(2):125–132. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8013794/">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>Crisis response and home support services</bold></text></paragraph>
+ <list kind="ordered" start="45">
+  <listItem>
+   <paragraph><text>Aldridge S, Lacey T. Urgent Community Response: evidence scan. The Strategy Unit, February 2022. </text><text><link href="https://www.strategyunitwm.nhs.uk/sites/default/files/2022-05/Urgent%20Community%20Response%20Evidence%20Scan%202022%20%281%29.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Edgar K, Iliffe S, Doll HA, Clarke MJ, Gonçalves-Bradley DC, Wong E, Shepperd S. Admission avoidance hospital at home. Cochrane Database Syst Rev 2024;3:CD007491. doi:10.1002/14651858.CD007491.pub3. </text><text><link href="https://doi.org/10.1002/14651858.CD007491.pub3">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Georghiou T, Steventon A. Effect of the British Red Cross 'Support at Home' service on hospital utilisation. Nuffield Trust, 2014. </text><text><link href="https://nuffieldtrust.org.uk/research/effect-of-the-british-red-cross-support-at-home-service-on-hospital-utilisation">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Hagen TP, Tjerbo T. The causal effect of community hospitals on general hospital admissions: evaluation of a natural experiment using register data. Int J Integr Care 2023;23(2):10. doi:10.5334/ijic.6515. </text><text><link href="https://doi.org/10.5334/ijic.6515">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>National Audit Office. Primary and community healthcare support for people living with frailty. HC 1518, Session 2024–2026. 5 December 2025. </text><text><link href="https://www.nao.org.uk/wp-content/uploads/2025/12/Primary-and-community-healthcare-support-for-people-living-with-frailty.pdf">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Sempé L, Billings J, Lloyd-Sherlock P. Multidisciplinary interventions for reducing the avoidable displacement from home of frail older people: a systematic review. BMJ Open 2019;9(11):e030687. </text><text><link href="https://doi.org/10.1136/bmjopen-2019-030687">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Shepperd S, et al. Is comprehensive geriatric assessment admission avoidance hospital at home an alternative to hospital admission for older persons? A randomized trial. Ann Intern Med 2021;174:889–898. doi:10.7326/M20-5688. </text><text><link href="https://doi.org/10.7326/M20-5688">Link</link></text><text>. Full report: Health Soc Care Deliv Res 2022, doi:10.3310/HTAF1569. </text><text><link href="https://doi.org/10.3310/HTAF1569">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Steventon A, Bardsley M, Billings J, Georghiou T, Lewis G. An evaluation of the impact of community-based interventions on hospital use: a case study of eight Partnership for Older People Projects (POPP). Nuffield Trust, 2011. </text><text><link href="https://nuffieldtrust.org.uk/research/an-evaluation-of-the-impact-of-community-based-interventions-on-hospital-use">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Steventon A, Bardsley M, Billings J, Georghiou T, Lewis GH. The role of matched controls in building an evidence base for hospital-avoidance schemes: a retrospective evaluation. Health Serv Res 2012;47(4):1679–1698. doi:10.1111/j.1475-6773.2011.01367.x. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3401405">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Swanson JO, Hagen TP. Reinventing the community hospital: a retrospective population-based cohort study of a natural experiment using register data. BMJ Open 2016;6:e012892. doi:10.1136/bmjopen-2016-012892. </text><text><link href="https://doi.org/10.1136/bmjopen-2016-012892">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>S</bold></text><text><bold>tudies of why people are admitted: second search (7)</bold></text></paragraph>
+ <list kind="ordered" start="58">
+  <listItem>
+   <paragraph><text>De Korte-Verhoef MC, Pasman HRW, Schweitzer BPM, Francke AL, Onwuteaka-Philipsen BD, Deliens L. How could hospitalisations at the end of life have been avoided? A qualitative retrospective study of the perspectives of general practitioners, nurses and family carers. PLoS ONE 2015;10(3):e0118971. doi:10.1371/journal.pone.0118971. </text><text><link href="https://doi.org/10.1371/journal.pone.0118971">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Glette MK, Kringeland T, Røise O, Wiig S. Exploring physicians' decision-making in hospital readmission processes: a comparative case study. BMC Health Serv Res 2018;18:725. doi:10.1186/s12913-018-3538-3. </text><text><link href="https://doi.org/10.1186/s12913-018-3538-3">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Hoare S, Kelly MP, Barclay S. Home care and end-of-life hospital admissions: a retrospective interview study in English primary and secondary care. Br J Gen Pract 2019;69(685):e561. doi:10.3399/bjgp19X704561. </text><text><link href="https://doi.org/10.3399/bjgp19X704561">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Ohta R, Yakabe T, Sano C. Decision-making in the admission of older patients: a thematic analysis from multiple-stakeholder perspectives. Cureus 2024;16(1):e51966. doi:10.7759/cureus.51966. </text><text><link href="https://doi.org/10.7759/cureus.51966">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Pohontsch NJ, Scherer M, Eisele M. (In-)formal caregivers' and general practitioners' views on hospitalizations of people with dementia: an exploratory qualitative interview study. BMC Health Serv Res 2017;17:530. doi:10.1186/s12913-017-2484-9. </text><text><link href="https://doi.org/10.1186/s12913-017-2484-9">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Pope I, Burn H, Ismail SA, Harris T, McCoy D. A qualitative study exploring the factors influencing admission to hospital from the emergency department. BMJ Open 2017;7(8):e011543. doi:10.1136/bmjopen-2016-011543. </text><text><link href="https://doi.org/10.1136/bmjopen-2016-011543">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>van den Broek S, Roordink M, Willems O, Sir Ö, Westert GP, Hesselink G, Schoon Y. Perspectives of older patients on the preventability of their unplanned emergency department return visit within 30 days in the Netherlands: a multicentre mixed methods study. BMJ Open 2025;15:e088972. doi:10.1136/bmjopen-2024-088972. </text><text><link href="https://doi.org/10.1136/bmjopen-2024-088972">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>Other reviews</bold></text></paragraph>
+ <list kind="ordered" start="65">
+  <listItem>
+   <paragraph><text>Davies R, Booker M, Ives J, Huntley A. How do primary care clinicians approach hospital admission decisions for people in the final year of life? A systematic review and narrative synthesis. Palliat Med 2024;38(8):806–817. doi:10.1177/02692163241269671. </text><text><link href="https://doi.org/10.1177/02692163241269671">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Eusebio C, Leary A. Admission avoidance in UK healthcare: what works and what doesn't? A hermeneutic review. medRxiv 2025 (preprint, not peer reviewed). doi:10.1101/2025.03.06.25323302. </text><text><link href="https://doi.org/10.1101/2025.03.06.25323302">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Lemoyne SE, Herbots HH, De Blick D, Remmen R, Monsieurs KG, Van Bogaert P. Appropriateness of transferring nursing home residents to emergency departments: a systematic review. BMC Geriatr 2019;19:17. doi:10.1186/s12877-019-1028-z. </text><text><link href="https://doi.org/10.1186/s12877-019-1028-z">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Merrick E, Bloomfield K, Seplaki C, et al. A systematic review of reasons and risks for acute service use by older adult residents of long-term care. J Clin Nurs 2025;34:697–714. doi:10.1111/jocn.17165. </text><text><link href="https://doi.org/10.1111/jocn.17165">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Thissen S, Sizoo E, Smalbrugge M, Gerritsen DL, Perry M. From bubbling to boiling over: a meta-ethnography of the process towards and during crisis from the perspectives of persons living with dementia, informal carers and healthcare professionals. Age Ageing 2026;55(1):afaf383. </text><text>doi:10.1093/ageing/afaf383. </text><text><link href="https://doi.org/10.1093/ageing/afaf383">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Thwaites R, Glasby J, Le Mesurier N, Littlechild R. Room for one more? A review of the literature on 'inappropriate' admissions to hospital for older people in the English NHS. Health Soc Care Community 2017;25(1):1–10. doi:10.1111/hsc.12281. </text><text><link href="https://doi.org/10.1111/hsc.12281">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>What "preventable" means, how much, and variation</bold></text></paragraph>
+ <list kind="ordered" start="71">
+  <listItem>
+   <paragraph><text>Busby J, Purdy S, Hollingworth W. Opportunities for primary care to reduce hospital admissions: a cross-sectional study of geographical variation. Br J Gen Pract 2017;67(654):e20–e28. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5198609">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Hodgson K, Deeny SR, Steventon A. Ambulatory care-sensitive conditions: their potential uses and limitations. BMJ Qual Saf 2019;28(6):429–433. </text><text><link href="https://doi.org/10.1136/bmjqs-2018-008820">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Marszalek K. What can local variation in avoidable emergency admissions tell us? Nuffield Trust; 27 October 2026. </text><text><link href="https://www.nuffieldtrust.org.uk/resource/what-can-local-variation-in-avoidable-emergency-admissions-tell-us">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>O'Cathain A, Knowles E, Maheswaran R, et al. A system-wide approach to explaining variation in potentially avoidable emergency admissions: national ecological study. BMJ Qual Saf 2014;23(1):47–55. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3888597">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>OECD. Health at a Glance 2025: OECD Indicators. Avoidable hospital admissions. Paris: OECD Publishing; 2025. </text><text><link href="https://www.oecd.org/en/publications/health-at-a-glance-2025_8f9e3f98-en/full-report/avoidable-hospital-admissions_2a8e2482.html">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Purdy S, Griffin TP, Salisbury C, Sharp D. Ambulatory care sensitive conditions: terminology and disease coding need to be more specific to aid policy makers and clinicians. Public Health 2009;123(2):169–173. </text><text><link href="https://doi.org/10.1016/j.puhe.2008.11.001">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Renom-Guiteras A, Uhrenfeldt L, Meyer G, Mann E. Assessment tools for determining appropriateness of admission to acute care of persons transferred from long-term care facilities: a systematic review. BMC Geriatr 2014;14:80. </text><text><link href="https://doi.org/10.1186/1471-2318-14-80">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Santos R, Rice N, Gravelle H. Patterns of emergency admissions for ambulatory care sensitive conditions: a spatial cross-sectional analysis of observational data. BMJ Open 2020;10(11):e039910. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7643517/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>van Walraven C, Bennett C, Jennings A, Austin PC, Forster AJ. Proportion of hospital readmissions deemed avoidable: a systematic review. CMAJ 2011;183(7):E391–E402. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3080556">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>Discharge</bold></text></paragraph>
+ <list kind="ordered" start="80">
+  <listItem>
+   <paragraph><text>Gonçalves-Bradley DC, Lannin NA, Clemson L, Cameron ID, Shepperd S. Discharge planning from hospital. Cochrane Database Syst Rev 2022;2:CD000313. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8867723">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Leppin AL, Gionfriddo MR, Kessler M, et al. Preventing 30-day hospital readmissions: a systematic review and meta-analysis of randomized trials. JAMA Intern Med 2014;174(7):1095–1107. </text><text><link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4249925">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <paragraph><text><bold>Policy</bold></text></paragraph>
+ <list kind="ordered" start="82">
+  <listItem>
+   <paragraph><text>Department of Health and Social Care. Fit for the future: 10 Year Health Plan for England. CP 1350. July 2025. </text><text><link href="https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Department of Health and Social Care, NHS England. Neighbourhood health framework. 17 March 2026. </text><text><link href="https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>National Audit Office. Planning for the Better Care Fund. HC 781. November 2014. </text><text><link href="https://www.nao.org.uk/reports/planning-better-care-fund-2/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>National Audit Office. Health and social care integration. HC 1011. February 2017. </text><text><link href="https://www.nao.org.uk/reports/health-and-social-care-integration/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Scottish Government. Health and Care Improving Flow Plan 2026 to 2031. August 2026. </text><text><link href="https://www.gov.scot/publications/health-care-improving-flow-plan-2026-2031/">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Welsh Government. Six goals for urgent and emergency care: policy handbook 2021 to 2026. </text><text><link href="https://www.gov.wales/six-goals-urgent-and-emergency-care-policy-handbook-2021-2026">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Welsh Government. Emergency and Acute Care Wales. November 2026. </text><text><link href="https://www.gov.wales/sites/default/files/publications/2026-11/emergency-and-acute-care-wales_0.pdf">Link</link></text></paragraph>
+  </listItem>
+ </list>
+ <list kind="ordered" start="89">
+  <listItem>
+   <paragraph><text>Department of Health and Social Care. New personalised care to keep 1.8 million people out of hospital. Press release, 18 November 2026. </text><text><link href="https://www.gov.uk/government/news/new-personalised-care-to-keep-18-million-people-out-of-hospital">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Department of Health (Northern Ireland). Health and Social Care NI Reset Plan. 9 July 2025. </text><text><link href="https://www.health-ni.gov.uk/publications/health-and-social-care-reset-plan">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Department of Health (Northern Ireland). A vision for neighbourhood health and wellbeing in Northern Ireland: policy framework. March 2026. </text><text><link href="https://www.health-ni.gov.uk/sites/default/files/2026-03/Neighbourhood%20Model%20of%20Health%20and%20Wellbeing%20in%20Northern%20Ireland%20-%20Policy%20Framework%20-%20March%202026%20-%20FINAL%20PDF.PDF">Link</link></text></paragraph>
+  </listItem>
+  <listItem>
+   <paragraph><text>Department of Health (Northern Ireland). Northern Ireland Neighbourhood Health and Wellbeing: three year 2% resource guidance for Health and Social Care Trusts. June 2026. </text><text><link href="https://www.health-ni.gov.uk/sites/default/files/2026-06/Northern%20Ireland%20Neighbourhood%20Health%20and%20Wellbeing%20Three%20Year%202%25%20Guidance%20-%20June%202026.pdf">Link</link></text></paragraph>
+  </listItem>
+ </list>
+</doc>
