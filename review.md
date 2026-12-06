@@ -4,6 +4,8 @@ Anne Marie Cunningham, 4 December 2026
 
 This is the text of the review. The site, with the film, is at https://amcunningham.github.io/can-admissions-be-prevented/
 
+**How this review was made.** I used two AI models, Claude (Anthropic) and ChatGPT (OpenAI), to find studies, summarise them and draft the text. I have not read every included study in full. Over more than 100 revisions I read the papers behind key findings, questioned the summaries and conclusions, and had them checked against the sources and corrected. The question, the choice of what to include and the conclusions are mine. The film was made with Claude, working from the review; all its images are generated and the sound is synthesised.
+
 ## Summary
 
 Policy across the UK aims to reduce emergency admissions of older people by moving care into the community. In England, the Neighbourhood Health Framework (2026) sets a target of 10% fewer non-elective admissions by March 2029 for people with mid to severe frailty, in a care home or housebound, and for people at the end of life, and neighbourhood support teams announced in November 2026 are expected to cut about 4 million emergency bed days. In Northern Ireland, trusts are to move about 2% of hospital spending a year into neighbourhood services from 2026/27, with an initial focus on older people. An earlier English target, under the Better Care Fund, was not met.
@@ -43,7 +45,7 @@ Twenty-seven primary studies are included. Each asked professionals, patients or
 - 3 report accounts of specific admissions from professionals and family carers.
 - 5 review individual admissions or ED presentations and judge whether they were preventable.
 
-Twenty studies were found by searching from [Klunder et al. 2026](https://doi.org/10.1080/13814788.2026.2650928) and its references, and seven by a second search; neither search was systematic. Full texts were read for all 27. For the Danish project ([Poulsen 2026](https://doi.org/10.1080/07370016.2026.2708347)), the root-cause analysis with patients and relatives is so far only a conference abstract.
+Twenty studies were found by searching from [Klunder et al. 2026](https://doi.org/10.1080/13814788.2026.2650928) and its references, and seven by a second search; neither search was systematic. Full texts of all 27 were obtained and summarised with AI assistance; I read the papers behind key findings and checked summaries against the sources during revision. For the Danish project ([Poulsen 2026](https://doi.org/10.1080/07370016.2026.2708347)), the root-cause analysis with patients and relatives is so far only a conference abstract.
 
 The second search, in December 2026, used citation searching from the included studies and two reviews, and targeted database searches. It found seven studies that meet the same inclusion rule, which are included with the first 20, and six related reviews, which are described in the appendix.
 
