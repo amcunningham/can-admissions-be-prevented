@@ -14,7 +14,7 @@ The working copy links a study where it is first cited. The build adds a link to
 
 ## How it was made
 
-The working copy of the review is edited elsewhere and exported here. Claude, an AI model made by Anthropic, helped find and summarise the studies and draft the review. The film was made with Claude, working from the review. All the images in it are generated, none shows a real person, place or record, and the sound is synthesised.
+The working copy of the review is edited elsewhere and exported here. Two AI models, Claude (Anthropic) and ChatGPT (OpenAI), were used to find studies, summarise them and draft the review. I have not read every included study in full. Over more than 100 revisions I read the papers behind key findings, questioned the summaries and conclusions, and had them checked against the sources and corrected. The question, the choice of what to include and the conclusions are mine. The film was made with Claude, working from the review. All the images in it are generated, none shows a real person, place or record, and the sound is synthesised.
 
 The review's methods and limitations are set out in its "Question and methods" section.
 

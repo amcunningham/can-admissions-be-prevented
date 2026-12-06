@@ -373,6 +373,7 @@ ABOUT = (
 
 title = date = author = None
 sections = []
+preamble = []
 cur = None
 last_heading = ''
 fig_done = 0
@@ -400,6 +401,9 @@ for el in root:
             continue
         t = inline(el)
         if not t:
+            continue
+        if cur is None:
+            preamble.append(f'<p>{t}</p>')
             continue
         cls = ' class="reflabel"' if cur['slug'] == 'references' else ''
         cur['parts'].append(f'<p{cls}>{t}</p>')
@@ -432,6 +436,8 @@ def toc_html():
 
 
 body = [f'<section id="{s["slug"]}"><h2>{s["head"]}</h2>' + ''.join(s['parts']) + '</section>' for s in sections]
+if preamble:
+    body.insert(0, '<div class="preamble">' + ''.join(preamble) + '</div>')
 body.append('<section id="about"><h2>About</h2>' + ABOUT + '</section>')
 
 page = ((ROOT / 'build' / 'template.html').read_text(encoding='utf-8')
