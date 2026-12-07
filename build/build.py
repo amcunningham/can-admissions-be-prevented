@@ -128,6 +128,16 @@ for _e in REFS:
             _links = [l.get('href') for l in _li.iter('link')]
             if _links:
                 REF_ITEMS.append((''.join(_li.itertext()).strip(), _links[0]))
+REF_NUM = {}                                         # reference number -> its link, for "(1, 9, 16)" in the text
+REF_LISTS = set()
+for _e in REFS:
+    if _e.tag == 'list' and _e.get('kind') == 'ordered':
+        REF_LISTS.add(id(_e))
+        for _n, _li in enumerate(_e.findall('listItem'), int(_e.get('start') or 1)):
+            _links = [l.get('href') for l in _li.iter('link')]
+            if _links:
+                REF_NUM[_n] = _links[0]
+STUDY_NUMS = re.compile(r'\((\d{1,3}(?:, \d{1,3})+)\)|All but (\d{1,3}(?:, \d{1,3})*(?: and \d{1,3})?)')
 for _k, _u in EXTRA['author_year'].items():         # 4. studies the review names without any link
     KEY2URL.setdefault(_k, _u)
 
@@ -235,7 +245,16 @@ def _linked_runs(par):
         return rr
     text = ''.join(t for t, b, h in rr)
     marks = [(b, h) for t, b, h in rr for _ in t]
-    spans = find_mentions(text, [h is None for b, h in marks])
+    free = [h is None for b, h in marks]
+    spans = find_mentions(text, free)
+    for m in STUDY_NUMS.finditer(text):                # "(7, 8, 13)": each number links to its reference
+        g = 1 if m.group(1) else 2
+        for n in re.finditer(r'\d+', m.group(g)):
+            a, b = m.start(g) + n.start(), m.start(g) + n.end()
+            if int(n.group()) in REF_NUM and all(free[a:b]) and not any(a < e2 and s2 < b for s2, e2, _ in spans):
+                spans.append((a, b, f'ref:{n.group()}'))
+                ADDED['study number'] += 1
+    spans.sort()
     if not spans:
         return rr
     for s, e, href in spans:
@@ -273,6 +292,8 @@ def inline(par):
     for t, b, h in runs(par):
         t, prev = smart(t, prev)
         e = html.escape(t, quote=False)
+        if h and h.startswith('ref:'):
+            h = '#ref-' + h[4:]
         if h:
             e = f'<a href="{html.escape(h, quote=True)}">{e}</a>'
         if b:
@@ -302,6 +323,7 @@ def list_html(l):
     start = l.get('start')
     a = f' start="{start}"' if (tag == 'ol' and start and start != '1') else ''
     items = []
+    n = int(start or 1)
     for li in l.findall('listItem'):
         inner = []
         for ch in li:
@@ -309,7 +331,9 @@ def list_html(l):
                 inner.append(inline(ch))
             elif ch.tag == 'list':
                 inner.append(list_html(ch))
-        items.append('<li>' + '<br>'.join(i for i in inner if i) + '</li>')
+        rid = f' id="ref-{n}"' if id(l) in REF_LISTS else ''
+        items.append(f'<li{rid}>' + '<br>'.join(i for i in inner if i) + '</li>')
+        n += 1
     return f'<{tag}{a}>' + ''.join(items) + f'</{tag}>'
 
 
@@ -465,6 +489,8 @@ def md_inline(par):
         if not core:
             s += t
             continue
+        if h and h.startswith('ref:'):
+            h = f'{SITE}#ref-{h[4:]}'   # the reference in the site's list
         if h:
             core = f'[{core}]({h})'
         if b:
