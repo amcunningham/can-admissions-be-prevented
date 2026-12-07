@@ -137,7 +137,7 @@ for _e in REFS:
             _links = [l.get('href') for l in _li.iter('link')]
             if _links:
                 REF_NUM[_n] = _links[0]
-STUDY_NUMS = re.compile(r'\((\d{1,3}(?:, \d{1,3})+)\)|All but (\d{1,3}(?:, \d{1,3})*(?: and \d{1,3})?)')
+STUDY_NUMS = re.compile(r'\((\d{1,3}(?:, \d{1,3})+)\)')
 for _k, _u in EXTRA['author_year'].items():         # 4. studies the review names without any link
     KEY2URL.setdefault(_k, _u)
 
