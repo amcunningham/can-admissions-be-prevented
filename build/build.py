@@ -348,7 +348,7 @@ def table_html(t, label):
     return ''.join(h)
 
 
-def unit_row(label, n, total=60):
+def unit_row(label, n, total=91):
     marks = ''.join('<i class="on"></i>' if k < n else '<i></i>' for k in range(total))
     return f'<div class="urow"><span class="ulabel">{label}</span><span class="ubar" aria-hidden="true">{marks}</span><span class="unum">{n}</span></div>'
 
@@ -356,11 +356,11 @@ def unit_row(label, n, total=60):
 # The one figure on the page. Its three counts are those in the paragraph marked figure="studies" in review.xml;
 # change them here if that paragraph changes.
 FIGURE = ('<figure class="fig"><div class="units">'
-          + unit_row('The point of crisis', 55)
-          + unit_row('Ongoing care before the crisis', 45)
-          + unit_row('A recent discharge from hospital', 13)
-          + '</div><figcaption>Number of the 60 studies in which what could have been done differently concerned each '
-            'point. In 44 studies it concerned more than one.</figcaption></figure>')
+          + unit_row('The point of crisis', 86)
+          + unit_row('Ongoing care before the crisis', 62)
+          + unit_row('A recent discharge from hospital', 16)
+          + '</div><figcaption>Number of the 91 studies in which what could have been done differently concerned each '
+            'point. In 64 studies it concerned more than one.</figcaption></figure>')
 
 ABOUT = (
     '<p>One interest to declare: I have chaired the independent steering committee of PRISMATIC 2, the study that '
