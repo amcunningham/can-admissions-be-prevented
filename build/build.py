@@ -148,7 +148,7 @@ def key_regex(key):
 
 KEY_RX = [(k, key_regex(k)) for k in sorted(KEY2URL, key=len, reverse=True)]
 
-# the 27 included studies, for mentions by first author alone
+# the included studies, for mentions by first author alone
 _big = max((e for e in BODY if e.tag == 'table'), key=lambda t: len(t.findall('row')))
 _by_surname = {}
 for _r in _big.findall('row')[1:]:
@@ -348,7 +348,7 @@ def table_html(t, label):
     return ''.join(h)
 
 
-def unit_row(label, n, total=27):
+def unit_row(label, n, total=60):
     marks = ''.join('<i class="on"></i>' if k < n else '<i></i>' for k in range(total))
     return f'<div class="urow"><span class="ulabel">{label}</span><span class="ubar" aria-hidden="true">{marks}</span><span class="unum">{n}</span></div>'
 
@@ -356,11 +356,11 @@ def unit_row(label, n, total=27):
 # The one figure on the page. Its three counts are those in the paragraph marked figure="studies" in review.xml;
 # change them here if that paragraph changes.
 FIGURE = ('<figure class="fig"><div class="units">'
-          + unit_row('The point of crisis', 23)
-          + unit_row('Ongoing care before the crisis', 18)
-          + unit_row('A recent discharge from hospital', 9)
-          + '</div><figcaption>Number of the 27 studies in which what could have been done differently concerned each '
-            'point. In 17 studies it concerned more than one.</figcaption></figure>')
+          + unit_row('The point of crisis', 55)
+          + unit_row('Ongoing care before the crisis', 45)
+          + unit_row('A recent discharge from hospital', 13)
+          + '</div><figcaption>Number of the 60 studies in which what could have been done differently concerned each '
+            'point. In 44 studies it concerned more than one.</figcaption></figure>')
 
 ABOUT = (
     '<p>One interest to declare: I have chaired the independent steering committee of PRISMATIC 2, the study that '
