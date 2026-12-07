@@ -318,6 +318,10 @@ def unique(slug):
     return slug
 
 
+# Bullets that can be linked to directly: the start of the bullet's text -> its id in the page
+BULLET_ANCHORS = {'Out-of-hours and weekend gaps': 'out-of-hours'}
+
+
 def list_html(l):
     tag = 'ol' if l.get('kind') == 'ordered' else 'ul'
     start = l.get('start')
@@ -332,6 +336,11 @@ def list_html(l):
             elif ch.tag == 'list':
                 inner.append(list_html(ch))
         rid = f' id="ref-{n}"' if id(l) in REF_LISTS else ''
+        first = li.find('paragraph')
+        lead = ''.join(first.itertext()).strip() if first is not None else ''
+        for k, v in BULLET_ANCHORS.items():
+            if lead.startswith(k):
+                rid = f' id="{v}"'
         items.append(f'<li{rid}>' + '<br>'.join(i for i in inner if i) + '</li>')
         n += 1
     return f'<{tag}{a}>' + ''.join(items) + f'</{tag}>'
